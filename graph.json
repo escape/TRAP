@@ -1,0 +1,4894 @@
+{
+  "meta": {
+    "version": "0.2-demo",
+    "schema": 2,
+    "note": "Compiled by scripts/build.mjs"
+  },
+  "clusters": [
+    {
+      "id": "conspiracy_collapse",
+      "color": "#a09cb0",
+      "name": "Conspiracy & collapse",
+      "order": 3,
+      "risk_theme": "Paranoia → anti-system action",
+      "tagline": "Promises hidden knowledge. Delivers paranoia and disconnection from everyone"
+    },
+    {
+      "id": "exit",
+      "name": "Exit & Recovery",
+      "order": 5,
+      "tagline": "Off-ramps: where people leave a pipeline.",
+      "color": "#4a7a52",
+      "risk_theme": "n/a — these are landing states, not traps."
+    },
+    {
+      "id": "fitness_body",
+      "color": "#5dca85",
+      "name": "Fitness & body obsession",
+      "order": 4,
+      "risk_theme": "Obsession → manosphere pipeline",
+      "tagline": "Promises health and discipline. Delivers obsession, injury, and a body that's"
+    },
+    {
+      "id": "hustle_wealth",
+      "color": "#e0a84b",
+      "name": "Hustle & wealth culture",
+      "order": 2,
+      "risk_theme": "Financial exploitation → political grievance",
+      "tagline": "Promises financial freedom. Delivers courses about selling courses, and financial"
+    },
+    {
+      "id": "lifestyle_aesthetic",
+      "color": "#7ec97a",
+      "name": "Lifestyle & aesthetic pipelines",
+      "order": 1,
+      "risk_theme": "Cosplay → ethno-nationalism",
+      "tagline": "Promises heritage and authenticity. Delivers cosplay of a past that never"
+    },
+    {
+      "id": "manosphere",
+      "color": "#e24b4a",
+      "name": "The manosphere",
+      "order": 1,
+      "risk_theme": "Gender grievance → extremism",
+      "tagline": "Promises masculine self-improvement. Delivers chronic grievance and isolation"
+    },
+    {
+      "id": "online_culture",
+      "color": "#6bb8e0",
+      "name": "Online culture & gaming",
+      "order": 3,
+      "risk_theme": "Desensitization → identity fusion",
+      "tagline": "Promises belonging and fun. Delivers desensitization and identity fusion"
+    },
+    {
+      "id": "political_machines",
+      "color": "#b4a0e8",
+      "name": "Political identity machines",
+      "order": 2,
+      "risk_theme": "Tribal loyalty → enemy-making",
+      "tagline": "Promises purpose and patriotism. Delivers tribal loyalty tests and enemy-making"
+    }
+  ],
+  "tags": [
+    {
+      "id": "aesthetic",
+      "description": "Relating to visual or stylistic aesthetic movements",
+      "label": "Aesthetic"
+    },
+    {
+      "id": "community",
+      "description": "Focused on building or joining communities",
+      "label": "Community"
+    },
+    {
+      "id": "conspiracy",
+      "description": "Involving conspiracy theories or thinking",
+      "label": "Conspiracy"
+    },
+    {
+      "id": "convergence",
+      "description": "Distinct identities or clusters co-mobilizing on a single shared point without a direct pipeline edge",
+      "label": "Convergence"
+    },
+    {
+      "id": "financial",
+      "description": "Related to financial matters, wealth, or economic status",
+      "label": "Financial"
+    },
+    {
+      "id": "gambling",
+      "description": "Involving gambling behaviors or addiction",
+      "label": "Gambling"
+    },
+    {
+      "id": "health",
+      "description": "Focused on health, wellness, or medical topics",
+      "label": "Health"
+    },
+    {
+      "id": "isolation",
+      "description": "Involving social isolation or withdrawal",
+      "label": "Isolation"
+    },
+    {
+      "id": "masculinity",
+      "description": "Related to masculinity, gender roles, or male identity",
+      "label": "Masculinity"
+    },
+    {
+      "id": "mimetic",
+      "description": "Involving mimetic desire or rivalry — imitation-driven convergence on a shared object or enemy",
+      "label": "Mimetic"
+    },
+    {
+      "id": "moral_panic",
+      "description": "A manufactured or amplified wave of disproportionate fear aimed at a target or category",
+      "label": "Moral panic"
+    },
+    {
+      "id": "political",
+      "description": "Involving political beliefs or activism",
+      "label": "Political"
+    },
+    {
+      "id": "scapegoat",
+      "description": "A target that absorbs accumulated grievance and re-coheres rival in-groups against it",
+      "label": "Scapegoat"
+    },
+    {
+      "id": "spiritual",
+      "description": "Related to spiritual or religious beliefs",
+      "label": "Spiritual"
+    },
+    {
+      "id": "violence",
+      "description": "Involving violence, aggression, or harm",
+      "label": "Violence"
+    }
+  ],
+  "tactics": [
+    {
+      "id": "conspiracy_thinking",
+      "description": "Presents unfalsifiable hidden-knowledge framework as superior insight.",
+      "label": "Conspiracy thinking"
+    },
+    {
+      "id": "dehumanization",
+      "description": "Progressively strips out-group members of individuality or humanity to",
+      "label": "Dehumanization"
+    },
+    {
+      "id": "fear_monetization",
+      "description": "Converts ongoing threat anxiety into product sales, subscriptions, or",
+      "label": "Fear monetization"
+    },
+    {
+      "id": "identity_fusion",
+      "description": "Merges personal identity with group identity so that questioning the",
+      "label": "Identity fusion"
+    },
+    {
+      "id": "irony_shield",
+      "description": "Deploys humour, memes, and plausible deniability to circulate genuinely",
+      "label": "Irony shield"
+    },
+    {
+      "id": "isolation_from_support_networks",
+      "description": "Systematically separates target from friends, family, or institutions",
+      "label": "Isolation from support networks"
+    },
+    {
+      "id": "magical_thinking",
+      "description": "Frames belief or spiritual alignment as a causal mechanism for material",
+      "label": "Magical thinking"
+    },
+    {
+      "id": "manufactured_urgency",
+      "description": "Creates artificial time pressure or crisis framing to prevent deliberate",
+      "label": "Manufactured urgency"
+    },
+    {
+      "id": "mimetic_convergence",
+      "description": "Converts a breaking event into a shared enemy that temporarily fuses rival in-groups,   using the victim as a discharge valve for accumulated grievance.",
+      "label": "Mimetic convergence"
+    },
+    {
+      "id": "parasocial_replacement",
+      "description": "Substitutes algorithmically mediated relationship with an influencer",
+      "label": "Parasocial replacement"
+    },
+    {
+      "id": "parental_anxiety_exploitation",
+      "description": "Weaponises fear for children's safety or future to bypass critical thinking.",
+      "label": "Parental anxiety exploitation"
+    },
+    {
+      "id": "pseudo_intellectual_cover",
+      "description": "Uses dense or academic-sounding language to make extreme positions feel",
+      "label": "Pseudo-intellectual cover"
+    },
+    {
+      "id": "sunk_cost_entrenchment",
+      "description": "Deepens commitment by ensuring the target has already sacrificed relationships,",
+      "label": "Sunk-cost entrenchment"
+    },
+    {
+      "id": "us_vs_them_framing",
+      "description": "Reduces complex social reality to a binary of in-group (enlightened)",
+      "label": "Us vs. them framing"
+    },
+    {
+      "id": "wellness_to_conspiracy_pipeline",
+      "description": "Uses legitimate health concern as gateway to medical and institutional",
+      "label": "Wellness-to-conspiracy pipeline"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "accelerationist",
+      "name": "The accelerationist / Siege-pilled",
+      "aka": "Skull mask · saints culture · read Siege · Terrorgram adjacent · collapse now",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "violence",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "dehumanization",
+        "us_vs_them_framing",
+        "sunk_cost_entrenchment",
+        "manufactured_urgency"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 5,
+      "reversibility": 1,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "nihilism",
+          "desire for meaning through destruction",
+          "violent ideation",
+          "cult susceptibility"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "18+ months (hard to escape without intensive intervention)"
+      },
+      "hook": "The system cannot be reformed — it must be destroyed. Accelerate the collapse. Become the   catalyst.",
+      "cost": "This is the operational end of the radicalization pipeline. A designated terrorist ideology that   has directly inspired mass shootings, infrastructure attacks, and assassination plots across   multiple countries. Youth are specifically targeted — multiple prosecutions involve teenagers. The   skull mask aesthetic makes terrorism feel like an identity rather than a crime.",
+      "intervention": {
+        "alternative": "Deradicalization programs, trauma-informed therapy, genuine community belonging",
+        "breaking": "Recognize that the \"acceleration\" frame is designed so any real-world event — including   atrocities — confirms the ideology; a belief system that treats mass murder as confirmation is   not analysis, it's a trap",
+        "resources": [
+          "Life After Hate (lifeafterhate.org)",
+          "Moonshot CVE",
+          "FBI deradicalization contacts",
+          "crisis intervention services"
+        ]
+      }
+    },
+    {
+      "id": "alpha_male",
+      "name": "The alpha male disciple",
+      "aka": "Alpha · HVM · top G follower · high-value man",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "financial",
+        "community",
+        "political"
+      ],
+      "tactics": [
+        "us_vs_them_framing",
+        "fear_monetization",
+        "identity_fusion",
+        "manufactured_urgency"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "status anxiety",
+          "need for respect",
+          "hierarchical thinking"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "2–6 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "Learn dominance. Be the man women want and other men respect. Confidence, status, control.",
+      "cost": "Performing dominance 24/7 is exhausting. Relationships become transactional power games. Any   softness feels like failure. Research shows anxiety goes up, not down.",
+      "intervention": {
+        "alternative": "Authentic confidence-building (martial arts with humility culture, mentorship, cooperative team   sports)",
+        "breaking": "Notice the anxiety beneath the performance — the identity promises confidence but delivers   performance pressure",
+        "resources": [
+          "Men's support groups",
+          "therapy for performance anxiety"
+        ]
+      }
+    },
+    {
+      "id": "anon",
+      "name": "The anon",
+      "aka": "Anon · lurker · chanposter · glowie-spotter · newfag/oldfag",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "community",
+        "isolation",
+        "political",
+        "violence"
+      ],
+      "tactics": [
+        "irony_shield",
+        "isolation_from_support_networks",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for anonymity",
+          "distrust of authority",
+          "need for insider status"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Real truth lives in anonymous spaces. Mainstream media lies. Here, people say what they really   think.",
+      "cost": "Anonymity removes accountability and rewards the most extreme voices. Normalization of slurs,   violence, and dehumanization happens gradually and feels like honesty. The culture punishes   moderation.",
+      "intervention": {
+        "alternative": "Anonymous but moderated support groups, privacy-focused but accountable communities",
+        "breaking": "Notice that the \"truth\" is often just the most extreme opinion, not the most accurate",
+        "resources": [
+          "Privacy guides",
+          "digital security resources"
+        ]
+      }
+    },
+    {
+      "id": "anti_tech_primitivist",
+      "name": "The anti-tech primitivist",
+      "aka": "Kaczynski poster · Uncle Ted · return to monke · anprim · reject technology",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "conspiracy",
+        "aesthetic"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "identity_fusion"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–35",
+        "gender": "mixed",
+        "psychology": [
+          "tech anxiety",
+          "desire for authenticity",
+          "anti-civilization sentiment"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Technology is destroying human connection, autonomy, and the natural world. The Luddites were   right. Industrial society has been a disaster.",
+      "cost": "Taps into genuine and widespread tech anxiety — especially among young people who grew up with   social media's harms. But the community venerates a convicted terrorist as a prophet. The irony of   posting anti-technology ideology using smartphones is treated as a joke, but accelerationist   recruiters treat these spaces as serious hunting grounds.",
+      "intervention": {
+        "alternative": "Genuine digital minimalism, tech ethics advocacy, community organizing for platform regulation",
+        "breaking": "Notice the contradiction between the diagnosis (tech is addictive and harmful) and the   prescribed cure (more time on the platforms venerating the diagnosis)",
+        "resources": [
+          "Center for Humane Technology",
+          "digital wellbeing resources",
+          "tech policy advocacy organizations"
+        ]
+      }
+    },
+    {
+      "id": "anti_woke",
+      "name": "The anti-woke crusader",
+      "aka": "Anti-DEI · anti-CRT · cancel culture fighter · common sense conservative",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "manufactured_urgency",
+        "us_vs_them_framing",
+        "fear_monetization"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–60",
+        "gender": "mixed",
+        "psychology": [
+          "fear of change",
+          "need for certainty",
+          "moral panic"
+        ],
+        "socioeconomic": "middle-class to affluent"
+      },
+      "timeline": {
+        "deepening": "6–24 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Common sense is under attack. Someone needs to stand up for reality against ideology run amok.",
+      "cost": "A permanently expanding list of enemies. The content requires ever-new threats to sustain   engagement. You stay in a state of chronic alarm about things that mostly don't affect your daily   life. The alarm itself becomes addictive.",
+      "intervention": {
+        "alternative": "Issue-based organizing, local community involvement, fact-checking",
+        "breaking": "Track how many \"threats\" actually affect your life vs. how much time you spend worrying",
+        "resources": [
+          "Fact-checking sites",
+          "local government meetings"
+        ]
+      }
+    },
+    {
+      "id": "antivax_parent",
+      "name": "The anti-vax parent",
+      "aka": "Medical freedom mom · crunchy to alt-right · informed consent · do your own research",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "health",
+        "community",
+        "political"
+      ],
+      "tactics": [
+        "parental_anxiety_exploitation",
+        "wellness_to_conspiracy_pipeline",
+        "conspiracy_thinking",
+        "identity_fusion"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–45",
+        "gender": "female_heavy",
+        "psychology": [
+          "parental anxiety",
+          "distrust of institutions",
+          "wellness-to-conspiracy pathway"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "You're just protecting your kids. The pharmaceutical industry has financial incentives to hide   risks. Parental instinct matters more than corporate science.",
+      "cost": "Starts with understandable parental anxiety and legitimate questions about corporate influence.   But the community systematically replaces medical evidence with influencer anecdotes. Children   suffer preventable diseases. The identity becomes totalizing — once you distrust vaccines, you're   primed to distrust all institutions.",
+      "intervention": {
+        "alternative": "Science-literate parenting communities, pediatricians open to questions, evidence-based   integrative health",
+        "breaking": "Notice when parental instinct is being used to override evidence rather than inform it — and who   profits from that override",
+        "resources": [
+          "American Academy of Pediatrics resources",
+          "Children's Hospital of Philadelphia Vaccine Education Center"
+        ]
+      }
+    },
+    {
+      "id": "biohacker",
+      "name": "The biohacker",
+      "aka": "Optimization · quantified self · nootropic stack · longevity protocol",
+      "kind": "belief_state",
+      "cluster": "fitness_body",
+      "volatility": "static",
+      "tags": [
+        "health",
+        "spiritual",
+        "community",
+        "political"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "identity_fusion",
+        "pseudo_intellectual_cover"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 2,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–45",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for control",
+          "fear of death",
+          "perfectionism"
+        ],
+        "socioeconomic": "affluent"
+      },
+      "timeline": {
+        "deepening": "6–24 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Your body is a machine you can optimize. Science has the tools. Most people are operating at 30%.",
+      "cost": "Endless optimization becomes its own anxiety. There's always another supplement, protocol, or   metric. Health becomes a competitive performance rather than a state of wellbeing. You're never   'optimized' enough. The supplement and wearables industry profits from the perpetual gap between   where you are and where you theoretically could be.",
+      "intervention": {
+        "alternative": "Evidence-based health practices, mindful movement, preventive care with a real physician",
+        "breaking": "Notice that optimization anxiety is worse than the baseline health issues you started with",
+        "resources": [
+          "Evidence-based fitness communities",
+          "primary care physicians",
+          "registered dietitians"
+        ]
+      }
+    },
+    {
+      "id": "black_pill",
+      "name": "Black Piller",
+      "aka": "Blackpill · Incel",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "isolation",
+        "violence"
+      ],
+      "tactics": [
+        "dehumanization",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 2,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16-30",
+        "gender": "male_heavy",
+        "socioeconomic": "mixed",
+        "psychology": [
+          "hopelessness",
+          "humiliation"
+        ]
+      },
+      "timeline": {
+        "entry": "weeks",
+        "deepening": "months",
+        "terminal": "months to years"
+      },
+      "hook": "The most 'honest' answer: nothing you do matters, your fate was sealed by genetics. There's grim   relief in giving up.",
+      "cost": "Deterministic despair that has been linked to self-harm and, in extreme cases, targeted violence.",
+      "intervention": {
+        "breaking": "Crisis intervention and clinical support; one person who refuses to give up on them.",
+        "alternative": "Trauma-informed therapy addressing despair, shame, and suicidality.",
+        "resources": [
+          "Crisis lines (988 US / local equivalents)",
+          "Exit / deradicalization programs"
+        ]
+      }
+    },
+    {
+      "id": "boogaloo_boy",
+      "name": "The Boogaloo boy",
+      "aka": "Boog · big igloo · big luau · Hawaiian shirt militia · Liberty Boys",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "violence",
+        "conspiracy"
+      ],
+      "tactics": [
+        "irony_shield",
+        "manufactured_urgency",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "male_heavy",
+        "psychology": [
+          "anti-government sentiment",
+          "desire for belonging",
+          "accelerationist thinking"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "The system is beyond reform. A reckoning is coming and you should be ready. It's patriotic to   resist tyranny — and we make it fun.",
+      "cost": "Ironic branding (Hawaiian shirts, igloo memes) disguises serious anti-government accelerationism.   The movement deliberately blurs political lines, recruiting from libertarian, anti-government, and   even some left-adjacent spaces. The 'fun' aesthetic makes preparation for civil conflict feel like   a subculture rather than a militia.",
+      "intervention": {
+        "alternative": "Legitimate civil liberties advocacy, constitutional law organizations, community civic   engagement",
+        "breaking": "Separate the aesthetic from the operational content — the memes are a recruitment funnel, not   just humor",
+        "resources": [
+          "ACLU civil liberties resources",
+          "Institute for Constitutional Advocacy",
+          "local civic engagement programs"
+        ]
+      }
+    },
+    {
+      "id": "boss_babe",
+      "name": "The boss babe / MLM recruit",
+      "aka": "Network marketing · hun · girl boss · work from your phone · financial freedom for moms",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "community",
+        "spiritual"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "fear_monetization",
+        "isolation_from_support_networks",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 2,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–45",
+        "gender": "female_heavy",
+        "psychology": [
+          "financial anxiety",
+          "desire for independence",
+          "need for sisterhood"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Be your own boss while raising your kids. Join a sisterhood of entrepreneurs. Financial   independence on your own terms.",
+      "cost": "99% of MLM participants lose money according to FTC data. The 'sisterhood' is a sales downline.   You're the customer disguised as a business owner. Relationships get strip-mined for leads. The   empowerment language masks a pyramid structure.",
+      "intervention": {
+        "alternative": "Genuine entrepreneurship education, women's business networks, cooperative employment models",
+        "breaking": "Calculate total spend vs. total revenue, including required product purchases — the math is   almost always negative",
+        "resources": [
+          "FTC MLM resources",
+          "SCORE women's entrepreneurship programs",
+          "Small Business Administration"
+        ]
+      }
+    },
+    {
+      "id": "bronze_age_aesthete",
+      "name": "The Bronze Age aesthete",
+      "aka": "BAP follower · vitalist · sun and steel · Nietzschean",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "political",
+        "spiritual",
+        "community"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "identity_fusion",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for elitism",
+          "need for meaning",
+          "intellectual vanity"
+        ],
+        "socioeconomic": "middle-class to affluent"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "Elite classical aesthetics. The body beautiful. Nietzschean strength against modern decadence.",
+      "cost": "Fascist ideology dressed in gym selfies and marble statue memes. The aesthetic sophistication   makes the politics feel like philosophy rather than supremacism. The intellectual gatekeeping   creates a flattering sense of belonging to an elite.",
+      "intervention": {
+        "alternative": "Classical philosophy study, fitness without ideology, art appreciation",
+        "breaking": "Read Nietzsche's actual works (he hated antisemites) and notice the distortion",
+        "resources": [
+          "Philosophy departments",
+          "classical studies"
+        ]
+      }
+    },
+    {
+      "id": "campus_conservative",
+      "name": "The campus conservative warrior",
+      "aka": "TPUSA activist · own-the-libs debater · Prove Me Wrong fan",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "masculinity",
+        "aesthetic"
+      ],
+      "tactics": [
+        "manufactured_urgency",
+        "us_vs_them_framing",
+        "identity_fusion",
+        "fear_monetization"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–25",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for status",
+          "need to win",
+          "fear of being \"cancelled"
+        ],
+        "socioeconomic": "middle-class to affluent"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Be brave enough to speak truth on a liberal campus. You're the real rebel. Free speech matters.",
+      "cost": "Debate is staged as performance, not inquiry. The format is designed so the experienced speaker   always wins against unprepared students. You learn to see opponents as props for viral clips, not   as people with perspectives worth engaging.",
+      "intervention": {
+        "alternative": "Genuine debate clubs, critical thinking courses, interfaith/dialogue groups",
+        "breaking": "Notice that the \"debate\" is about winning, not learning; the opponent is a prop",
+        "resources": [
+          "Campus free speech centers",
+          "dialogue facilitation training"
+        ]
+      }
+    },
+    {
+      "id": "carnivore_devotee",
+      "name": "The carnivore / ancestral diet devotee",
+      "aka": "Lion diet · raw meat · seed oil truther · anti-plant",
+      "kind": "belief_state",
+      "cluster": "fitness_body",
+      "volatility": "static",
+      "tags": [
+        "health",
+        "spiritual",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "conspiracy_thinking",
+        "identity_fusion",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–50",
+        "gender": "mixed",
+        "psychology": [
+          "desire for control",
+          "distrust of science",
+          "need for simplicity"
+        ],
+        "socioeconomic": "middle-class"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Modern nutrition science is corrupted by industry. Our ancestors knew better. Eat like a predator.",
+      "cost": "Orthorexia wrapped in anti-establishment credibility. Food becomes a moral and tribal identity   marker. Genuine nutrition gets replaced by ideology. Disagreement becomes evidence of   brainwashing.",
+      "intervention": {
+        "alternative": "Evidence-based nutrition, registered dietitians, balanced eating",
+        "breaking": "Notice that the \"ancestral\" diet ignores the diversity of actual ancestral diets",
+        "resources": [
+          "Academy of Nutrition and Dietetics",
+          "peer-reviewed nutrition studies"
+        ]
+      }
+    },
+    {
+      "id": "christian_nationalist",
+      "name": "The Christian nationalist",
+      "aka": "Tradcath political · America is a Christian nation · dominionist · TPUSA Faith",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "spiritual",
+        "violence"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "us_vs_them_framing",
+        "manufactured_urgency",
+        "isolation_from_support_networks"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–60",
+        "gender": "mixed",
+        "psychology": [
+          "fear of secularism",
+          "need for order",
+          "religious identity"
+        ],
+        "socioeconomic": "middle-class to affluent"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "Western civilization was built on Christian values. Losing religion means losing everything good   about society.",
+      "cost": "Theocratic politics disguised as cultural preservation. Demands conformity with specific religious   interpretations while claiming persecution. Creates in-group/out-group dynamics based on faith   rather than ethnicity — but the two converge quickly.",
+      "intervention": {
+        "alternative": "Interfaith dialogue, progressive Christianity, separation of church and state advocacy",
+        "breaking": "Notice that the \"Christian values\" demanded are often political, not theological",
+        "resources": [
+          "Religious freedom organizations",
+          "interfaith groups"
+        ]
+      }
+    },
+    {
+      "id": "clean_girl",
+      "name": "The clean girl / old money aspirant",
+      "aka": "Quiet luxury · old money aesthetic · that girl · soft life · vanilla girl",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "parasocial_replacement",
+        "identity_fusion"
+      ],
+      "harm_to_self": 2,
+      "harm_to_others": 2,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–30",
+        "gender": "female_heavy",
+        "psychology": [
+          "aesthetic identity",
+          "desire for status",
+          "algorithmic capture"
+        ],
+        "socioeconomic": "middle-class"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Effortless elegance. Natural beauty. Understated wealth. Reject the chaos of modernity for   timeless refinement.",
+      "cost": "Seemingly apolitical aesthetics that algorithmically bridge to conservative and tradwife content.   The 'timeless' and 'classic' framing maps neatly onto reactionary nostalgia. The subtlety is the   point — you absorb the values through the visuals long before encountering explicit ideology.",
+      "intervention": {
+        "alternative": "Fashion and aesthetics communities with diverse perspectives, sustainable fashion activism",
+        "breaking": "Notice when aesthetic content starts carrying political content — trace who is producing it and   what else they promote",
+        "resources": [
+          "Media literacy resources",
+          "feminist fashion analysis",
+          "platform algorithm transparency tools"
+        ]
+      }
+    },
+    {
+      "id": "cottagecore_convert",
+      "name": "The cottagecore-to-trad convert",
+      "aka": "Homesteading · back to the land · wholesome living · pastoral",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "spiritual",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "isolation_from_support_networks"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "female_heavy",
+        "psychology": [
+          "desire for simplicity",
+          "fear of modernity",
+          "need for community"
+        ],
+        "socioeconomic": "middle-class"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "Reject corporate modernity. Grow your own food. Simple living. Community.",
+      "cost": "Genuine desire for simpler living gets channeled into an ethno-pastoral fantasy. 'Return to the   land' becomes 'return to racial homogeneity.' The aesthetic gradually acquires political content   so slowly you don't notice the shift.",
+      "intervention": {
+        "alternative": "Sustainable farming without ideology, diverse homesteading communities",
+        "breaking": "Notice when \"simple living\" starts excluding people based on race or background",
+        "resources": [
+          "Permaculture groups",
+          "diverse farming cooperatives"
+        ]
+      }
+    },
+    {
+      "id": "crypto_bro",
+      "name": "The crypto bro",
+      "aka": "Degen · diamond hands · HODL army · ape in · wagmi",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "political",
+        "conspiracy",
+        "community"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "manufactured_urgency",
+        "identity_fusion",
+        "parasocial_replacement"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for quick wealth",
+          "distrust of institutions",
+          "fomo"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "2–8 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "Early adopters get rich. The old financial system is corrupt. This is the great equalizer.",
+      "cost": "Retail investors suffer the vast majority of total losses. Influencer-driven fraud campaigns   specifically target the most economically vulnerable. You're exit liquidity, not early money.   Leaked data shows 160+ influencers accepted undisclosed paid promotions from a single project.",
+      "intervention": {
+        "alternative": "Traditional investing education, diversified portfolios, regulated financial advisors",
+        "breaking": "Track your net loss vs. the \"wins\" you see online; realize you are the product being sold to   scammers",
+        "resources": [
+          "SEC investor alerts",
+          "r/CryptoCurrency (critical analysis threads)"
+        ]
+      }
+    },
+    {
+      "id": "dark_enlightenment",
+      "name": "The dark enlightenment reader",
+      "aka": "NRx · neo-reactionary · Moldbug follower · cathedral critic",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "spiritual",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "identity_fusion",
+        "us_vs_them_framing",
+        "dehumanization"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 2,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "20–40",
+        "gender": "male_heavy",
+        "psychology": [
+          "intellectual vanity",
+          "desire for elitism",
+          "fear of democracy"
+        ],
+        "socioeconomic": "affluent"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "36+ months (hard to escape)"
+      },
+      "hook": "Democracy is a failed experiment. A clear-eyed, intellectually rigorous analysis of power.",
+      "cost": "Academic-sounding justification for authoritarianism and racial hierarchy. The complexity of the   writing makes readers feel intelligent for agreeing. Deliberately obscure prose filters for people   susceptible to flattery.",
+      "intervention": {
+        "alternative": "Political philosophy study, democratic theory, critical thinking",
+        "breaking": "Notice that the \"analysis\" always concludes with the author's preferred hierarchy",
+        "resources": [
+          "Political science departments",
+          "democratic theory resources"
+        ]
+      }
+    },
+    {
+      "id": "disillusionment",
+      "name": "Disillusionment",
+      "kind": "exit_state",
+      "cluster": "exit",
+      "note": "Failed predictions or hypocrisy crack the framework's certainty.",
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06"
+    },
+    {
+      "id": "doomer",
+      "name": "The doomer",
+      "aka": "Black pill nihilist · it's over · collapse-aware · reject hope",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "conspiracy",
+        "isolation",
+        "community"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "isolation_from_support_networks",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 4,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "mixed",
+        "psychology": [
+          "learned helplessness",
+          "depression",
+          "existential dread"
+        ],
+        "socioeconomic": "precarious"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "12+ months (hard to escape)"
+      },
+      "hook": "You see reality clearly. Everything is getting worse. At least you're not naive.",
+      "cost": "Learned helplessness as an identity. Nihilism feels like intelligence but functions as paralysis.   The community punishes hope and rewards despair. Nothing can improve because improvement would   threaten the identity.",
+      "intervention": {
+        "alternative": "Constructive activism, community building, therapy for depression",
+        "breaking": "Recognize that despair is a choice that serves the algorithm, not a fact of reality",
+        "resources": [
+          "Mental health resources",
+          "climate action groups (constructive)"
+        ]
+      }
+    },
+    {
+      "id": "dropshipper",
+      "name": "The dropshipper / course seller",
+      "aka": "Digital entrepreneur · passive income · FBA guru · info product creator",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "community",
+        "political"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "manufactured_urgency",
+        "sunk_cost_entrenchment",
+        "parasocial_replacement"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "mixed",
+        "psychology": [
+          "desire for freedom",
+          "fear of employment",
+          "get-rich-quick mindset"
+        ],
+        "socioeconomic": "precarious"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Be your own boss. Location independence. Make money while you sleep.",
+      "cost": "The product is the dream of selling the product. Most revenue comes from selling the course, not   from what the course teaches. A pyramid with extra steps. The 'results' shown are the revenue from   selling the course to you.",
+      "intervention": {
+        "alternative": "Legitimate e-commerce education, small business development centers",
+        "breaking": "Ask \"Who is buying the course?\" and realize the answer is \"people like you\"",
+        "resources": [
+          "SCORE mentors",
+          "local SBDCs"
+        ]
+      }
+    },
+    {
+      "id": "eco_fascist",
+      "name": "The eco-fascist",
+      "aka": "Pine Tree Party · green nationalist · return to nature · reject modernity",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "aesthetic",
+        "violence",
+        "community"
+      ],
+      "tactics": [
+        "manufactured_urgency",
+        "identity_fusion",
+        "dehumanization",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "mixed",
+        "psychology": [
+          "climate anxiety",
+          "aesthetic idealism",
+          "racial anxiety",
+          "anti-modernism"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "Environmental destruction is real and urgent. Industrial civilization is the problem. Nature   demands radical action to survive.",
+      "cost": "Fuses legitimate climate anxiety with white supremacist ideology. 'Overpopulation' becomes code   for non-white populations. 'Return to nature' means racially pure agrarian fantasy. Multiple mass   shooters have cited eco-fascist ideology. The visual culture — Nordic runes, pristine landscapes,   anti-industrial imagery — is deliberately beautiful.",
+      "intervention": {
+        "alternative": "Mainstream environmental activism, climate justice movements, environmental science education",
+        "breaking": "Notice that eco-fascist \"overpopulation\" arguments always target the same populations — trace   the logic to its conclusion",
+        "resources": [
+          "Sunrise Movement",
+          "Climate Justice Alliance",
+          "Sierra Club",
+          "Life After Hate deradicalization"
+        ]
+      }
+    },
+    {
+      "id": "edgelord",
+      "name": "The edgelord / shitposter",
+      "aka": "Troll · based poster · irony bro · just joking · it's a meme",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "isolation",
+        "violence"
+      ],
+      "tactics": [
+        "irony_shield",
+        "identity_fusion",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–25",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for attention",
+          "rebellion",
+          "testing boundaries"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "1–6 months",
+        "entry": "0–1 month",
+        "terminal": "N/A"
+      },
+      "hook": "It's just humor. You're smarter than people who get offended. Nothing is sacred — that's freedom.",
+      "cost": "Irony becomes a shield that lets genuinely hateful ideas circulate unchallenged. You can't tell   where the joke ends and the belief begins — and eventually, neither can you. Researchers call this   the 'visual turn' of extremism.",
+      "intervention": {
+        "alternative": "Humor communities that punch up, not down, satire with purpose",
+        "breaking": "Ask \"If I wasn't joking, would I still say this?\" and notice the discomfort",
+        "resources": [
+          "Media literacy resources",
+          "critical thinking exercises"
+        ]
+      }
+    },
+    {
+      "id": "forex_trader",
+      "name": "The forex / day trader",
+      "aka": "Chart reader · signal group member · trading lifestyle",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "community",
+        "gambling"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "manufactured_urgency",
+        "parasocial_replacement"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–45",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for control",
+          "gambling addiction",
+          "need for excitement"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "2–6 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "Beat the market with technical analysis. Financial independence through skill and discipline.",
+      "cost": "Studies consistently show the vast majority of retail day traders lose money. Signal groups are   often pump-and-dump operations. Losses are hidden; wins are loudly advertised. The lifestyle   content exists to sell you the signal subscription.",
+      "intervention": {
+        "alternative": "Long-term investing, financial literacy courses, gambling addiction support",
+        "breaking": "Demand proof of long-term profitability from signal groups (they won't provide it)",
+        "resources": [
+          "NASAA investor alerts",
+          "Gamblers Anonymous"
+        ]
+      }
+    },
+    {
+      "id": "free_speech_absolutist",
+      "name": "The free speech absolutist",
+      "aka": "Marketplace of ideas · anti-censorship · debate me",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "manufactured_urgency",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "mixed",
+        "psychology": [
+          "desire for principle",
+          "fear of censorship",
+          "intellectual arrogance"
+        ],
+        "socioeconomic": "middle-class to affluent"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "All ideas deserve a hearing. Censorship is the real danger. Sunlight is the best disinfectant.",
+      "cost": "Gets weaponized to demand platforms for content designed to dehumanize. The 'principle' is   selectively applied — used to protect hate speech but rarely invoked to defend critics of the   movement from harassment campaigns.",
+      "intervention": {
+        "alternative": "Balanced free speech advocacy, platform accountability, constructive dialogue",
+        "breaking": "Notice the selective application of the principle; who gets silenced and who gets amplified?",
+        "resources": [
+          "Free speech organizations with clear ethical guidelines"
+        ]
+      }
+    },
+    {
+      "id": "fused_gamer",
+      "name": "The fused gamer",
+      "aka": "Gaming identity · clan loyalist · GamerGate veteran · gamer rights",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "community",
+        "political",
+        "isolation",
+        "masculinity"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "us_vs_them_framing",
+        "isolation_from_support_networks"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "identity fusion",
+          "loneliness",
+          "need for belonging"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Gaming is who you are, not just what you do. Your community gets you. Outsiders don't.",
+      "cost": "Peer-reviewed research shows identity fusion with gaming culture predicts endorsement of racism,   sexism, and extreme behaviors — especially in competitive/toxic game environments. Loneliness and   insecure attachment amplify the effect.",
+      "intervention": {
+        "alternative": "Cooperative gaming communities, hobby groups outside gaming",
+        "breaking": "Notice that the \"community\" attacks anyone who questions the culture, revealing it's about   control, not fun",
+        "resources": [
+          "Game developers' diversity statements",
+          "inclusive gaming forums"
+        ]
+      }
+    },
+    {
+      "id": "great_replacement",
+      "name": "The great replacement believer",
+      "aka": "Demographic realist · white genocide aware · Renaud Camus reader",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "political",
+        "violence",
+        "community"
+      ],
+      "tactics": [
+        "conspiracy_thinking",
+        "dehumanization",
+        "us_vs_them_framing",
+        "pseudo_intellectual_cover"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 5,
+      "reversibility": 1,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–50",
+        "gender": "male_heavy",
+        "psychology": [
+          "demographic anxiety",
+          "need for enemy",
+          "racial anxiety",
+          "conspiracy thinking"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "36+ months (hard to escape)"
+      },
+      "hook": "The numbers don't lie. Demographic change is deliberate. Someone is engineering this.",
+      "cost": "A conspiracy theory that converts demographic anxiety into a justification for ethnic cleansing.   'Remigration' is the polite policy proposal. The implication is always, ultimately, violence. It   is the ideological engine behind multiple mass shootings.",
+      "intervention": {
+        "alternative": "Immigration reform advocacy without conspiracy, demographic research, civil rights engagement",
+        "breaking": "Examine actual historical data on demographic change; notice that the catastrophe predicted   never arrives but the fear is continuously monetized and weaponized",
+        "resources": [
+          "SPLC",
+          "ADL",
+          "immigration policy research organizations",
+          "deradicalization programs"
+        ]
+      }
+    },
+    {
+      "id": "grindset_disciple",
+      "name": "The grindset disciple",
+      "aka": "Hustler · 4am club · no days off · rise and grind · Grindset Bro · Sigma",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "community",
+        "isolation",
+        "political",
+        "masculinity"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "identity_fusion",
+        "sunk_cost_entrenchment",
+        "manufactured_urgency"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "mixed",
+        "psychology": [
+          "economic anxiety",
+          "need for control",
+          "fear of mediocrity",
+          "status anxiety"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "While they sleep, you work. Discipline equals freedom. Your bank account   reflects your character. Wake at 5am, no excuses, escape the 9-to-5.",
+      "cost": "Reframes exploitation as virtue. Sleep deprivation and burnout become status   symbols. When you don't get rich, it must be your fault — you didn't grind   hard enough. The goalposts always move. Glorifies overwork and frames burnout   as virtue, while steering you toward paid 'mentorship' and risky bets.",
+      "intervention": {
+        "alternative": "Sustainable productivity methods, work-life balance communities, union   resources, genuine financial literacy and sustainable career building.",
+        "breaking": "Calculate the ROI of your \"grind\" hours vs. actual income; notice the   exhaustion masked as virtue. Realising the 'mentors' make money from selling   courses, not from the business they teach.",
+        "resources": [
+          "Burnout support groups",
+          "Financial literacy programs (non-sales)",
+          "Non-profit financial education",
+          "Career counselling"
+        ]
+      }
+    },
+    {
+      "id": "groyper",
+      "name": "The Groyper",
+      "aka": "America First · AF · Fuentes follower · based Catholic",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "violence",
+        "conspiracy"
+      ],
+      "tactics": [
+        "irony_shield",
+        "identity_fusion",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for purity",
+          "need for belonging",
+          "racial anxiety"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "True conservatism, not the watered-down establishment kind. Unapologetically pro-Western,   pro-Christian, pro-family.",
+      "cost": "Coded white nationalism using plausible deniability and irony. The movement explicitly targets   young men and uses humor to normalize ethnic hierarchy and antisemitism. The ironic veneer   dissolves under even light scrutiny.",
+      "intervention": {
+        "alternative": "Inclusive conservative groups, interfaith dialogues, community service",
+        "breaking": "Ask \"What does 'America First' mean for non-white Americans?\" and notice the silence",
+        "resources": [
+          "Anti-hate organizations",
+          "civil rights groups"
+        ]
+      }
+    },
+    {
+      "id": "gym_pipeline",
+      "name": "The gym-to-pipeline recruit",
+      "aka": "Looksmaxxer · gymcel · aesthetic bodybuilder · gym bro",
+      "kind": "belief_state",
+      "cluster": "fitness_body",
+      "volatility": "static",
+      "tags": [
+        "health",
+        "masculinity",
+        "community",
+        "political"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "fear_monetization"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "body image issues",
+          "desire for transformation",
+          "need for discipline"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Transform your body, transform your life. Discipline. Results. Respect.",
+      "cost": "The gym content is real and initially helpful — that's what makes it effective as a pipeline   entry. But the algorithm connects fitness to masculinity content to political content seamlessly.   Researchers found #gymtips and #redpill reach the same manosphere content equally fast.",
+      "intervention": {
+        "alternative": "Fitness communities focused on health, not ideology",
+        "breaking": "Notice when fitness advice turns into political or identity advice",
+        "resources": [
+          "Certified personal trainers",
+          "health-focused fitness groups"
+        ]
+      }
+    },
+    {
+      "id": "homeschool_ideologue",
+      "name": "The homeschool-to-ideology parent",
+      "aka": "Classical education · Charlotte Mason · kingdom education · decolonize from public school",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "political",
+        "community",
+        "spiritual"
+      ],
+      "tactics": [
+        "parental_anxiety_exploitation",
+        "isolation_from_support_networks",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "28–50",
+        "gender": "female_heavy",
+        "psychology": [
+          "parental anxiety",
+          "desire for control",
+          "fear of indoctrination"
+        ],
+        "socioeconomic": "middle-class"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "Public schools are indoctrinating your children. Take back control of their education. Build a   community of like-minded families.",
+      "cost": "Mixes legitimate educational freedom with ideological isolation. Curriculum materials increasingly   embed a Christian nationalist worldview as classical education. Children lose exposure to diverse   perspectives and institutional socialization. The parent community becomes a closed information   ecosystem that reinforces political radicalization.",
+      "intervention": {
+        "alternative": "Secular homeschooling co-ops, public school parent involvement, diverse educational enrichment",
+        "breaking": "Compare the curriculum to accredited standards; notice when \"classical education\" narrows rather   than expands",
+        "resources": [
+          "Homeschool Legal Defense Association (balanced)",
+          "public library educational programs",
+          "accreditation resources"
+        ]
+      }
+    },
+    {
+      "id": "identitarian",
+      "name": "The identitarian",
+      "aka": "Generation Identity · defend Europe · remigration advocate · ethnopluralist",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "violence",
+        "conspiracy"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "us_vs_them_framing",
+        "dehumanization",
+        "identity_fusion"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 5,
+      "reversibility": 2,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "mixed",
+        "psychology": [
+          "fear of replacement",
+          "need for order",
+          "racial anxiety"
+        ],
+        "socioeconomic": "middle-class to affluent"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "36+ months (hard to escape)"
+      },
+      "hook": "Protecting culture isn't racist — it's self-preservation. Every people has a right to their   homeland.",
+      "cost": "Euphemistic language for ethnic cleansing ideology. 'Remigration' means forced deportation based   on ethnicity. The intellectual veneer and calm tone make genocide-adjacent policy sound like a   reasonable cultural debate.",
+      "intervention": {
+        "alternative": "Cultural preservation without exclusion, immigration reform advocacy",
+        "breaking": "Translate \"remigration\" to \"forced deportation\" and notice the horror",
+        "resources": [
+          "Anti-racist education",
+          "refugee support organizations"
+        ]
+      }
+    },
+    {
+      "id": "incel",
+      "name": "The incel",
+      "aka": "Blackpiller · doomer · involuntary celibate · it's over",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "isolation",
+        "violence",
+        "community"
+      ],
+      "tactics": [
+        "us_vs_them_framing",
+        "identity_fusion",
+        "isolation_from_support_networks",
+        "sunk_cost_entrenchment",
+        "conspiracy_thinking"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": true,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "loneliness",
+          "hopelessness",
+          "need for community",
+          "desire for explanatory framework"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "1–6 months",
+        "entry": "0–1 month (rapid)",
+        "terminal": "6+ months (hard to escape without intervention)"
+      },
+      "hook": "You're not alone in your loneliness. There's a community that understands. It's not your fault —   it's biology.",
+      "cost": "Turns solvable social difficulties into a fixed biological destiny. The community actively   discourages hope and self-improvement. Suicidal ideation is normalized, not challenged. Research   shows loneliness transforms into anger via the echo chamber.",
+      "intervention": {
+        "alternative": "Support groups for social anxiety, genuine community building (sports, volunteering), crisis   hotlines",
+        "breaking": "Recognize that the community punishes hope and rewards despair; the \"biology\" argument is a   shield against agency",
+        "resources": [
+          "988 Suicide & Crisis Lifeline",
+          "r/IncelsSupport (moderated)",
+          "local mental health services"
+        ]
+      }
+    },
+    {
+      "id": "looksmaxxer",
+      "name": "The looksmaxxer",
+      "aka": "Mewing · bonesmashing · canthal tilt · PSL rating · rate me",
+      "kind": "belief_state",
+      "cluster": "fitness_body",
+      "volatility": "static",
+      "tags": [
+        "health",
+        "masculinity",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "identity_fusion",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–25",
+        "gender": "male_heavy",
+        "psychology": [
+          "body dysmorphia",
+          "desire for control",
+          "insecurity"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Your face determines your fate. But there are techniques to improve it. Maximize your genetic   potential.",
+      "cost": "Body dysmorphic fixation disguised as self-improvement. Creates obsessive measurement of facial   features, comparison spirals, and normalization of invasive procedures. There is always another   flaw to fix.",
+      "intervention": {
+        "alternative": "Body positivity, dermatology, plastic surgery counseling",
+        "breaking": "Notice that the \"techniques\" are often pseudoscience and the \"flaws\" are normal variation",
+        "resources": [
+          "Body dysmorphia support groups",
+          "certified medical professionals"
+        ]
+      }
+    },
+    {
+      "id": "luxury_lifestyle",
+      "name": "The luxury lifestyle aspirant",
+      "aka": "Billionaire mindset · that lifestyle · lambo mentality · rich mindset",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "aesthetic",
+        "community",
+        "political"
+      ],
+      "tactics": [
+        "parasocial_replacement",
+        "manufactured_urgency",
+        "fear_monetization"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "status anxiety",
+          "materialism",
+          "desire for validation"
+        ],
+        "socioeconomic": "precarious"
+      },
+      "timeline": {
+        "deepening": "2–8 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "Study the habits of the rich. Visualize success. Surround yourself with wealthy thinking.",
+      "cost": "Rented props, borrowed settings, fake screenshots. You're watching people pretend to be rich while   they monetize your attention. The aspiration becomes the product. The audience is   disproportionately young men in economic precarity.",
+      "intervention": {
+        "alternative": "Value-based living, minimalism, community building",
+        "breaking": "Reverse image search the \"luxury\" photos; notice the disconnect between image and reality",
+        "resources": [
+          "Minimalist communities",
+          "financial independence (real) resources"
+        ]
+      }
+    },
+    {
+      "id": "manifestation_entrepreneur",
+      "name": "The manifestation entrepreneur",
+      "aka": "Law of attraction · abundance mindset · high-vibe CEO · manifest it",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "spiritual",
+        "community"
+      ],
+      "tactics": [
+        "magical_thinking",
+        "fear_monetization",
+        "parasocial_replacement"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 2,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "female_heavy (but growing male)",
+        "psychology": [
+          "magical thinking",
+          "desire for control",
+          "spiritual bypassing"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Your thoughts create your reality. Wealth is a frequency. Align your energy and the money flows.",
+      "cost": "Turns structural economic problems into personal spiritual failures. When it doesn't work, you   'weren't believing hard enough.' Magical thinking replaces strategy. Poverty becomes a character   flaw.",
+      "intervention": {
+        "alternative": "Goal-setting frameworks, cognitive behavioral therapy, practical financial planning",
+        "breaking": "Notice that \"manifestation\" never addresses systemic barriers or requires action",
+        "resources": [
+          "Financial therapists",
+          "evidence-based self-help books"
+        ]
+      }
+    },
+    {
+      "id": "meme_warrior",
+      "name": "The meme warrior",
+      "aka": "Info warrior · digital soldier · meme army · culture warrior",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "conspiracy"
+      ],
+      "tactics": [
+        "irony_shield",
+        "identity_fusion",
+        "manufactured_urgency",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–35",
+        "gender": "mixed",
+        "psychology": [
+          "desire for purpose",
+          "need to fight",
+          "simplification of complex issues"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "You're fighting the culture war with humor and creativity. Memes change minds. You're on the front   line.",
+      "cost": "Political engagement becomes reduced to dunking and clipping. Complex issues become slogans.   You're generating free content for political operations while feeling like a rebel.",
+      "intervention": {
+        "alternative": "Issue-based organizing, fact-checking, constructive dialogue",
+        "breaking": "Trace who benefits from your memes (often political operatives) vs. who you think you're helping",
+        "resources": [
+          "Media bias charts",
+          "fact-checking organizations"
+        ]
+      }
+    },
+    {
+      "id": "mgtow",
+      "name": "The MGTOW",
+      "aka": "Men Going Their Own Way · monk mode · GYOW",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "isolation",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "us_vs_them_framing",
+        "isolation_from_support_networks",
+        "identity_fusion",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "20–40",
+        "gender": "male_heavy",
+        "psychology": [
+          "relationship trauma",
+          "resentment",
+          "avoidant attachment"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "4–12 months",
+        "entry": "1–4 months",
+        "terminal": "N/A"
+      },
+      "hook": "Opt out of a game you can't win. Focus on yourself. You don't need anyone's validation.",
+      "cost": "Marketed as freedom, functions as resentment management. The forums aren't about building a life —   they're about cataloging complaints about women. 'Going your own way' rarely leads anywhere new.",
+      "intervention": {
+        "alternative": "Genuinely independent living communities, solo travel, creative pursuits",
+        "breaking": "Track how much forum time is spent on \"going your own way\" vs. talking about women — the   contradiction reveals the real function",
+        "resources": [
+          "Divorce recovery groups",
+          "men's processing circles"
+        ]
+      }
+    },
+    {
+      "id": "mra",
+      "name": "The men's rights activist",
+      "aka": "MRA · father's rights · male disposability · egalitarian",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "us_vs_them_framing",
+        "manufactured_urgency",
+        "identity_fusion"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "20–45",
+        "gender": "male_heavy",
+        "psychology": [
+          "legitimate grievance",
+          "divorce or custody trauma",
+          "need for advocacy community"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Men face real institutional discrimination — in family courts, sentencing, education, workplace   deaths. Someone needs to advocate for them.",
+      "cost": "Starts with legitimate grievances that deserve attention, but the community channels them into   anti-feminist hostility rather than constructive advocacy. The discourse becomes about opposing   women's gains rather than addressing men's actual problems. Solutions never arrive because the   anger is the product.",
+      "intervention": {
+        "alternative": "Men's health advocacy organizations, domestic violence support for men, constructive fatherhood   groups",
+        "breaking": "Notice how much of the forum is spent opposing feminism rather than building solutions for men's   actual issues",
+        "resources": [
+          "Men's Health Network",
+          "Fathers & Families advocacy",
+          "male survivor support organizations"
+        ]
+      }
+    },
+    {
+      "id": "nofap_ascetic",
+      "name": "The NoFap ascetic",
+      "aka": "Semen retention · SR · monk mode · superpowers",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "health",
+        "spiritual",
+        "isolation"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "magical_thinking",
+        "identity_fusion",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 2,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "shame around sexuality",
+          "desire for control",
+          "magical thinking"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "2–6 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "Unlock superhuman focus, confidence, and attraction by controlling your body. Ancient wisdom meets   modern science.",
+      "cost": "Packages normal sexual health as a moral failing. Creates cycles of shame and relapse.   Pseudoscience dressed as discipline. Every 'relapse' reinforces self-loathing.",
+      "intervention": {
+        "alternative": "Healthy sex education, mindfulness practices without moral judgment",
+        "breaking": "Look for peer-reviewed studies on semen retention benefits (none exist) vs. the psychological   harm of shame cycles",
+        "resources": [
+          "AASECT certified therapists",
+          "sex-positive education resources"
+        ]
+      }
+    },
+    {
+      "id": "patriot_militia",
+      "name": "The patriot / militia-adjacent",
+      "aka": "Three percenter · oath keeper · constitutionalist · sheepdog",
+      "kind": "belief_state",
+      "cluster": "political_machines",
+      "volatility": "static",
+      "tags": [
+        "political",
+        "community",
+        "violence",
+        "conspiracy"
+      ],
+      "tactics": [
+        "manufactured_urgency",
+        "fear_monetization",
+        "us_vs_them_framing",
+        "isolation_from_support_networks"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–55",
+        "gender": "male_heavy",
+        "psychology": [
+          "fear of government",
+          "need for protection",
+          "hyper-masculinity"
+        ],
+        "socioeconomic": "middle-class"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "The government has overreached. Citizens must be ready. The founders intended this.",
+      "cost": "Perpetual threat readiness is psychologically corrosive. Stockpiling and training replace   community building. Trust in all institutions evaporates. You're always braced for an attack that   never comes, and it rewires your nervous system.",
+      "intervention": {
+        "alternative": "Community emergency response teams (CERT), disaster preparedness without ideology",
+        "breaking": "Notice that the \"threat\" is always vague and never materializes, but the fear is constant",
+        "resources": [
+          "FEMA resources",
+          "local emergency management"
+        ]
+      }
+    },
+    {
+      "id": "prepper",
+      "name": "The prepper / collapse-aware",
+      "aka": "SHTF prepper · grid-down ready · gray man · WROL",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "community",
+        "political",
+        "isolation"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "conspiracy_thinking",
+        "isolation_from_support_networks"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–55",
+        "gender": "male_heavy",
+        "psychology": [
+          "fear of collapse",
+          "need for self-sufficiency",
+          "distrust of institutions"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–24 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Systems are fragile. History shows collapse is inevitable. Be ready when others aren't.",
+      "cost": "Reasonable preparedness becomes an all-consuming identity. Social trust evaporates. Relationships   narrow to those who 'get it.' The collapse never comes but the preparation never ends. The gear   industry profits from your fear.",
+      "intervention": {
+        "alternative": "Community emergency preparedness (CERT), local mutual aid networks, realistic risk assessment",
+        "breaking": "Calculate the actual probability of scenarios you're preparing for vs. the time and money   invested; notice the gap",
+        "resources": [
+          "FEMA emergency preparedness resources",
+          "Red Cross training",
+          "mutual aid network directories"
+        ]
+      }
+    },
+    {
+      "id": "prosperity_gospel",
+      "name": "The prosperity gospel follower",
+      "aka": "Seed faith · name it and claim it · blessed · favor · kingdom entrepreneur",
+      "kind": "belief_state",
+      "cluster": "hustle_wealth",
+      "volatility": "static",
+      "tags": [
+        "financial",
+        "spiritual",
+        "community"
+      ],
+      "tactics": [
+        "magical_thinking",
+        "fear_monetization",
+        "identity_fusion",
+        "sunk_cost_entrenchment"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–60",
+        "gender": "mixed",
+        "psychology": [
+          "financial precarity",
+          "religious identity",
+          "magical thinking"
+        ],
+        "socioeconomic": "precarious"
+      },
+      "timeline": {
+        "deepening": "6–24 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "God wants you to be wealthy. Faith unlocks abundance. Your financial struggles reflect spiritual   blockages, not systemic problems.",
+      "cost": "Transfers money from economically vulnerable congregants to wealthy pastors. Poverty becomes a   spiritual failing. Medical emergencies go untreated in favor of prayer. Financial ruin is reframed   as insufficient faith rather than exploitation.",
+      "intervention": {
+        "alternative": "Mainline faith communities, financial literacy programs, community economic organizations",
+        "breaking": "Research the financial disclosures of the ministries demanding your seed faith — the pastor's   wealth vs. your giving reveals the model",
+        "resources": [
+          "Ministry Watch financial accountability",
+          "local credit unions",
+          "community financial counseling"
+        ]
+      }
+    },
+    {
+      "id": "pua",
+      "name": "The pick-up artist",
+      "aka": "PUA · game practitioner · seduction community",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "community",
+        "isolation"
+      ],
+      "tactics": [
+        "fear_monetization",
+        "pseudo_intellectual_cover",
+        "identity_fusion"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "male_heavy",
+        "psychology": [
+          "dating anxiety",
+          "desire for system/control",
+          "social skill deficit"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Social skills are learnable. There's a system for attraction. Practice makes perfect.",
+      "cost": "Reduces human connection to scripts and manipulation techniques. Women become targets, not people.   Real intimacy becomes impossible because genuine vulnerability is trained out of you.",
+      "intervention": {
+        "alternative": "Genuine social skills workshops, communication-focused therapy",
+        "breaking": "Notice that the \"system\" produces approaches, not relationships",
+        "resources": [
+          "Relationship counseling frameworks",
+          "consent-based dating communities"
+        ]
+      }
+    },
+    {
+      "id": "qanon",
+      "name": "The QAnon adherent",
+      "aka": "Patriot · digital soldier · WWG1WGA · trust the plan · White Hat",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "political",
+        "community",
+        "spiritual"
+      ],
+      "tactics": [
+        "conspiracy_thinking",
+        "identity_fusion",
+        "us_vs_them_framing",
+        "magical_thinking"
+      ],
+      "harm_to_self": 5,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "30–65",
+        "gender": "mixed",
+        "psychology": [
+          "need for meaning",
+          "identity fusion",
+          "paranoid ideation",
+          "parasocial connection"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "A secret war between good and evil. You've been chosen to see the truth. The storm is coming.",
+      "cost": "Parasocial relationship with an anonymous poster replaces real community. Every failed prediction   strengthens belief rather than weakening it. Family relationships are destroyed. The plan never   arrives, but waiting for it gives life structure — that's the product.",
+      "intervention": {
+        "alternative": "Media literacy communities, fact-checking resources, cult recovery support, family reconnection   therapy",
+        "breaking": "Track the list of failed predictions and notice that each failure is reframed as part of the   plan — a system designed to never be falsified is not knowledge",
+        "resources": [
+          "QAnon Casualties support community (r/QAnonCasualties)",
+          "cult recovery resources",
+          "family therapists"
+        ]
+      }
+    },
+    {
+      "id": "reconnection",
+      "name": "Reconnection",
+      "kind": "exit_state",
+      "cluster": "exit",
+      "note": "A real-world relationship re-opens what the pipeline closed off.",
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06"
+    },
+    {
+      "id": "red_piller",
+      "name": "The red piller",
+      "aka": "TRP · red-pilled · based",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "community",
+        "isolation",
+        "political"
+      ],
+      "tactics": [
+        "us_vs_them_framing",
+        "pseudo_intellectual_cover",
+        "conspiracy_thinking",
+        "identity_fusion"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–30",
+        "gender": "male_heavy",
+        "psychology": [
+          "insecure attachment",
+          "dating frustration",
+          "need for explanatory framework"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "3–9 months",
+        "entry": "0–3 months",
+        "terminal": "N/A (waypoint, not destination)"
+      },
+      "hook": "Finally understand why dating feels rigged. You'll see how the world really works once you take   the pill.",
+      "cost": "Turns ordinary insecurity into a totalizing, unfalsifiable worldview. Every failed interaction   becomes proof the system is broken. You become more suspicious, not more confident. Movember's   research found that young men who engage with masculinity influencers report higher levels of   worthlessness and nervousness.",
+      "intervention": {
+        "alternative": "Genuine social skills communities, therapy addressing attachment patterns",
+        "breaking": "Notice that the worldview explains failure but never predicts success — it's unfalsifiable",
+        "resources": [
+          "Movember mental health resources",
+          "Men's Sheds"
+        ]
+      }
+    },
+    {
+      "id": "schizoposer",
+      "name": "The schizoposer",
+      "aka": "Schizoposting · unhinged posting · cursed content · chronically online · mental illness aesthetic",
+      "kind": "belief_state",
+      "cluster": "online_culture",
+      "volatility": "static",
+      "tags": [
+        "community",
+        "political",
+        "violence",
+        "aesthetic"
+      ],
+      "tactics": [
+        "irony_shield",
+        "dehumanization",
+        "identity_fusion"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "14–25",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for transgression",
+          "dark humor",
+          "detachment",
+          "irony as identity"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "2–12 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "Transgressive, chaotic, darkly funny content. You're too online to care. Irony stacked on irony   until nothing matters.",
+      "cost": "Most participants are just engaging in transgressive humor. But accelerationist movements actively   co-opt these spaces, recruiting users who show the strongest fascination with violence and   disorder. The aesthetic normalizes extremist imagery by embedding it in layers of irony that make   sincerity undetectable — including to yourself.",
+      "intervention": {
+        "alternative": "Transgressive art and humor communities with editorial standards, creative writing, absurdist   communities with ethical limits",
+        "breaking": "Notice when the irony stops being funny and starts feeling like actual belief — that moment is   usually invisible until much later",
+        "resources": [
+          "Media literacy resources",
+          "mental health support for chronic online use",
+          "creative arts programs"
+        ]
+      }
+    },
+    {
+      "id": "self_improver",
+      "name": "Self-Improver",
+      "aka": "Looksmaxxer · Gym Bro · Discipline Guy",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "health"
+      ],
+      "tactics": [
+        "parasocial_replacement",
+        "manufactured_urgency"
+      ],
+      "harm_to_self": 1,
+      "harm_to_others": 1,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "15-24",
+        "gender": "male_heavy",
+        "socioeconomic": "mixed",
+        "psychology": [
+          "low self-worth",
+          "need for control"
+        ]
+      },
+      "timeline": {
+        "entry": "days",
+        "deepening": "weeks to months",
+        "terminal": "N/A"
+      },
+      "hook": "You feel adrift, so you decide to fix yourself: lift, eat clean, build discipline. It works, and   it feels like control.",
+      "cost": "The same feeds that taught you to train start explaining why you're unhappy — and the answer is   always someone else's fault.",
+      "intervention": {
+        "breaking": "Real-world fitness communities and coaches who keep the focus on the body, not on grievance.",
+        "alternative": "Structured sport and strength training with offline mentorship and measurable goals.",
+        "resources": [
+          "Local gyms and clubs",
+          "Evidence-based fitness creators"
+        ]
+      }
+    },
+    {
+      "id": "sigma_male",
+      "name": "The sigma male",
+      "aka": "Lone wolf · high-value male · sigma grindset",
+      "kind": "belief_state",
+      "cluster": "manosphere",
+      "volatility": "static",
+      "tags": [
+        "masculinity",
+        "isolation",
+        "financial",
+        "aesthetic"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "isolation_from_support_networks",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "16–28",
+        "gender": "male_heavy",
+        "psychology": [
+          "social anxiety",
+          "need for superiority narrative",
+          "avoidance attachment"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "2–8 months",
+        "entry": "0–2 months",
+        "terminal": "N/A"
+      },
+      "hook": "You're not a follower or a leader — you're above the hierarchy entirely. The lone genius who   doesn't need anyone.",
+      "cost": "Romanticizes isolation as superiority. Reframes inability to connect as a choice. You avoid   vulnerability by calling it weakness. The lonelier you get, the more the identity 'works.",
+      "intervention": {
+        "alternative": "Introvert-positive communities that don't frame connection as weakness",
+        "breaking": "Ask whether \"choosing\" isolation feels freeing or just familiar",
+        "resources": [
+          "Social anxiety support groups",
+          "solitude-vs-isolation self-assessments"
+        ]
+      }
+    },
+    {
+      "id": "sovereign_citizen",
+      "name": "The sovereign citizen",
+      "aka": "Freeman on the land · common law advocate · strawman theorist",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "conspiracy_thinking",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 4,
+      "reversibility": 3,
+      "entry_point": false,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–60",
+        "gender": "male_heavy",
+        "psychology": [
+          "distrust of authority",
+          "need for special knowledge",
+          "legal or financial grievance"
+        ],
+        "socioeconomic": "precarious to middle-class"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "The legal system is a corporation. You can opt out. True freedom through secret legal knowledge.",
+      "cost": "Legal pseudoscience that results in fines, imprisonment, and confrontations with law enforcement.   The knowledge is entirely fictional but presented with great confidence. Courts have zero patience   for it. Police encounters can turn lethal.",
+      "intervention": {
+        "alternative": "Legal aid societies, financial literacy resources, genuine civil rights advocacy",
+        "breaking": "Look up actual court outcomes for sovereign citizen arguments (consistently dismissed, often   criminally prosecuted)",
+        "resources": [
+          "Legal aid organizations",
+          "state bar association referrals",
+          "IRS taxpayer advocate"
+        ]
+      }
+    },
+    {
+      "id": "stoicism_larper",
+      "name": "The stoicism LARPer",
+      "aka": "Marcus Aurelius poster · modern stoic · discipline = freedom",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "spiritual",
+        "community",
+        "masculinity"
+      ],
+      "tactics": [
+        "pseudo_intellectual_cover",
+        "identity_fusion"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 2,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for control",
+          "fear of emotion",
+          "need for discipline"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Ancient philosophy for modern chaos. Control what you can. Be unshakeable.",
+      "cost": "Cherry-picks stoicism for emotional suppression rather than emotional processing. 'Don't feel'   gets confused with 'manage feelings wisely.' Vulnerability becomes weakness rather than a source   of connection and growth.",
+      "intervention": {
+        "alternative": "Mindfulness, therapy, genuine philosophical study",
+        "breaking": "Read the original Stoics (who valued community and reason, not suppression)",
+        "resources": [
+          "Stoic communities with balanced views",
+          "therapy"
+        ]
+      }
+    },
+    {
+      "id": "tradlife",
+      "name": "The tradlife adherent",
+      "aka": "Trad · tradwife fan · return to tradition · cottagecore-to-trad",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "spiritual",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "us_vs_them_framing",
+        "isolation_from_support_networks",
+        "manufactured_urgency"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "female_heavy (but growing male)",
+        "psychology": [
+          "desire for simplicity",
+          "fear of modernity",
+          "need for order"
+        ],
+        "socioeconomic": "middle-class"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Modern life is alienating because we abandoned time-tested wisdom. Traditional roles bring   fulfillment.",
+      "cost": "Idealizes a past that never existed as described. Reduces complex people to rigid roles.   'Tradition' is selectively curated to serve current political needs. The aesthetic is   Instagram-ready; the reality of pre-modern life was not.",
+      "intervention": {
+        "alternative": "Historical reenactment (accurate), sustainable living without ideology",
+        "breaking": "Research the actual mortality rates, lack of rights, and hardships of the \"traditional\" era",
+        "resources": [
+          "Historical societies",
+          "feminist history resources"
+        ]
+      }
+    },
+    {
+      "id": "tradwife_creator",
+      "name": "The tradwife creator",
+      "aka": "Ballerina Farm · homemaking influencer · biblical womanhood · soft femininity",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "spiritual",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "parasocial_replacement",
+        "identity_fusion",
+        "isolation_from_support_networks"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–35",
+        "gender": "female_heavy",
+        "psychology": [
+          "burnout",
+          "desire for simplicity",
+          "anti-feminist backlash",
+          "romantic idealism"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "6–18 months",
+        "entry": "0–6 months",
+        "terminal": "N/A"
+      },
+      "hook": "Feminism promised you could have it all, but you're exhausted. Embrace your femininity.   Domesticity is the path to fulfillment modern women forgot.",
+      "cost": "A curated performance of domesticity that conceals real costs — lost financial independence,   vulnerability to abuse, and the erasure of ambition. Research shows the aesthetic functions as   gateway content: algorithms connect tradwife viewers to male supremacist and white supremacist   content. The women who've left have described abusive marriages masked by Instagram aesthetics.",
+      "intervention": {
+        "alternative": "Work-life balance advocacy, feminist spirituality, sustainable homemaking without ideology",
+        "breaking": "Research the financial independence status of the women promoting tradwife content — most have   monetized the aesthetic into independent income while promoting dependence to their audience",
+        "resources": [
+          "National Domestic Violence Hotline",
+          "feminist financial independence resources",
+          "women's economic empowerment groups"
+        ]
+      }
+    },
+    {
+      "id": "viking_revivalist",
+      "name": "The Viking / Norse revivalist",
+      "aka": "Odinism · Norse pagan · Valhalla aesthetic · rune collector",
+      "kind": "belief_state",
+      "cluster": "lifestyle_aesthetic",
+      "volatility": "static",
+      "tags": [
+        "aesthetic",
+        "spiritual",
+        "political",
+        "community"
+      ],
+      "tactics": [
+        "identity_fusion",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 4,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "18–40",
+        "gender": "male_heavy",
+        "psychology": [
+          "desire for heritage",
+          "need for belonging",
+          "romanticism"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "12–36 months",
+        "entry": "0–12 months",
+        "terminal": "N/A"
+      },
+      "hook": "Connect with your ancestral roots. Warrior spirit. Pre-Christian European identity.",
+      "cost": "Legitimate interest in Norse culture gets hijacked as a vehicle for white ethnic identity. Runic   symbols and mythology become coded supremacist signaling. The line between historical hobby and   racial ideology is deliberately blurred.",
+      "intervention": {
+        "alternative": "Historical Norse studies, inclusive pagan groups, archaeology",
+        "breaking": "Research the actual diversity of Viking society and the lack of \"white\" identity",
+        "resources": [
+          "Academic Norse studies",
+          "inclusive pagan communities"
+        ]
+      }
+    },
+    {
+      "id": "wellness_conspiracy",
+      "name": "The wellness-to-conspiracy convert",
+      "aka": "Plandemic viewer · medical freedom · natural immunity · detox",
+      "kind": "belief_state",
+      "cluster": "conspiracy_collapse",
+      "volatility": "static",
+      "tags": [
+        "conspiracy",
+        "health",
+        "spiritual",
+        "community"
+      ],
+      "tactics": [
+        "wellness_to_conspiracy_pipeline",
+        "conspiracy_thinking",
+        "us_vs_them_framing"
+      ],
+      "harm_to_self": 3,
+      "harm_to_others": 3,
+      "reversibility": 3,
+      "entry_point": true,
+      "terminal": false,
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "target": {
+        "age": "25–45",
+        "gender": "female_heavy",
+        "psychology": [
+          "health anxiety",
+          "distrust of institutions",
+          "desire for natural solutions"
+        ],
+        "socioeconomic": "mixed"
+      },
+      "timeline": {
+        "deepening": "3–12 months",
+        "entry": "0–3 months",
+        "terminal": "N/A"
+      },
+      "hook": "Big pharma doesn't want you healthy. Natural solutions work. Question everything the establishment   tells you.",
+      "cost": "Legitimate skepticism about corporate influence gets hijacked into wholesale rejection of   medicine. People die following bad advice. Anti-vax becomes a gateway to political conspiracy   because the logic is the same: they're lying about everything.",
+      "intervention": {
+        "alternative": "Evidence-based integrative medicine, registered dietitians, functional medicine with scientific   grounding",
+        "breaking": "Notice when \"question everything\" becomes \"reject everything\" — skepticism requires evidence,   not just distrust",
+        "resources": [
+          "Science-Based Medicine",
+          "certified integrative health practitioners",
+          "registered dietitians"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "alpha_male__anti_woke",
+      "from": "alpha_male",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "alpha_male__crypto_bro",
+      "from": "alpha_male",
+      "to": "crypto_bro",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "alpha_male__pua",
+      "from": "alpha_male",
+      "to": "pua",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anon__accelerationist",
+      "from": "anon",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anon__groyper",
+      "from": "anon",
+      "to": "groyper",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anti_tech_primitivist__accelerationist",
+      "from": "anti_tech_primitivist",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anti_tech_primitivist__eco_fascist",
+      "from": "anti_tech_primitivist",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anti_tech_primitivist__prepper",
+      "from": "anti_tech_primitivist",
+      "to": "prepper",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anti_woke__christian_nationalist",
+      "from": "anti_woke",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anti_woke__great_replacement",
+      "from": "anti_woke",
+      "to": "great_replacement",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "anti_woke__homeschool_ideologue",
+      "from": "anti_woke",
+      "to": "homeschool_ideologue",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "antivax_parent__homeschool_ideologue",
+      "from": "antivax_parent",
+      "to": "homeschool_ideologue",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "antivax_parent__qanon",
+      "from": "antivax_parent",
+      "to": "qanon",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "antivax_parent__sovereign_citizen",
+      "from": "antivax_parent",
+      "to": "sovereign_citizen",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "biohacker__dark_enlightenment",
+      "from": "biohacker",
+      "to": "dark_enlightenment",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "biohacker__grindset_disciple",
+      "from": "biohacker",
+      "to": "grindset_disciple",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "black_pill__disillusionment",
+      "from": "black_pill",
+      "to": "disillusionment",
+      "type": "exit",
+      "strength": "low",
+      "confidence": "observed",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [
+        "ref: exit-program testimony"
+      ],
+      "mechanism": "Predictions about a hopeless future are contradicted by lived experience."
+    },
+    {
+      "id": "boogaloo_boy__accelerationist",
+      "from": "boogaloo_boy",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "boogaloo_boy__patriot_militia",
+      "from": "boogaloo_boy",
+      "to": "patriot_militia",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "boogaloo_boy__sovereign_citizen",
+      "from": "boogaloo_boy",
+      "to": "sovereign_citizen",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "boss_babe__tradlife",
+      "from": "boss_babe",
+      "to": "tradlife",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "boss_babe__wellness_conspiracy",
+      "from": "boss_babe",
+      "to": "wellness_conspiracy",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "bronze_age_aesthete__dark_enlightenment",
+      "from": "bronze_age_aesthete",
+      "to": "dark_enlightenment",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "bronze_age_aesthete__identitarian",
+      "from": "bronze_age_aesthete",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "campus_conservative__christian_nationalist",
+      "from": "campus_conservative",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "campus_conservative__groyper",
+      "from": "campus_conservative",
+      "to": "groyper",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "carnivore_devotee__antivax_parent",
+      "from": "carnivore_devotee",
+      "to": "antivax_parent",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "carnivore_devotee__tradlife",
+      "from": "carnivore_devotee",
+      "to": "tradlife",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "carnivore_devotee__wellness_conspiracy",
+      "from": "carnivore_devotee",
+      "to": "wellness_conspiracy",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "christian_nationalist__homeschool_ideologue",
+      "from": "christian_nationalist",
+      "to": "homeschool_ideologue",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "christian_nationalist__identitarian",
+      "from": "christian_nationalist",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "clean_girl__tradlife",
+      "from": "clean_girl",
+      "to": "tradlife",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "clean_girl__tradwife_creator",
+      "from": "clean_girl",
+      "to": "tradwife_creator",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "cottagecore_convert__eco_fascist",
+      "from": "cottagecore_convert",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "cottagecore_convert__identitarian",
+      "from": "cottagecore_convert",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "cottagecore_convert__tradlife",
+      "from": "cottagecore_convert",
+      "to": "tradlife",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "crypto_bro__anti_woke",
+      "from": "crypto_bro",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "crypto_bro__free_speech_absolutist",
+      "from": "crypto_bro",
+      "to": "free_speech_absolutist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "crypto_bro__qanon",
+      "from": "crypto_bro",
+      "to": "qanon",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "doomer__accelerationist",
+      "from": "doomer",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "doomer__black_pill",
+      "from": "doomer",
+      "to": "black_pill",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "doomer__eco_fascist",
+      "from": "doomer",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "doomer__incel",
+      "from": "doomer",
+      "to": "incel",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "dropshipper__crypto_bro",
+      "from": "dropshipper",
+      "to": "crypto_bro",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "eco_fascist__accelerationist",
+      "from": "eco_fascist",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "eco_fascist__great_replacement",
+      "from": "eco_fascist",
+      "to": "great_replacement",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "eco_fascist__identitarian",
+      "from": "eco_fascist",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "edgelord__accelerationist",
+      "from": "edgelord",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "edgelord__anon",
+      "from": "edgelord",
+      "to": "anon",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "edgelord__groyper",
+      "from": "edgelord",
+      "to": "groyper",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "forex_trader__crypto_bro",
+      "from": "forex_trader",
+      "to": "crypto_bro",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "free_speech_absolutist__groyper",
+      "from": "free_speech_absolutist",
+      "to": "groyper",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "free_speech_absolutist__identitarian",
+      "from": "free_speech_absolutist",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "fused_gamer__anti_woke",
+      "from": "fused_gamer",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "fused_gamer__meme_warrior",
+      "from": "fused_gamer",
+      "to": "meme_warrior",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "fused_gamer__red_piller",
+      "from": "fused_gamer",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "great_replacement__accelerationist",
+      "from": "great_replacement",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "great_replacement__identitarian",
+      "from": "great_replacement",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "grindset_disciple__anti_woke",
+      "from": "grindset_disciple",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "grindset_disciple__crypto_bro",
+      "from": "grindset_disciple",
+      "to": "crypto_bro",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "grindset_disciple__dropshipper",
+      "from": "grindset_disciple",
+      "to": "dropshipper",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "groyper__christian_nationalist",
+      "from": "groyper",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "groyper__identitarian",
+      "from": "groyper",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "gym_pipeline__alpha_male",
+      "from": "gym_pipeline",
+      "to": "alpha_male",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "gym_pipeline__grindset_disciple",
+      "from": "gym_pipeline",
+      "to": "grindset_disciple",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "gym_pipeline__red_piller",
+      "from": "gym_pipeline",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "homeschool_ideologue__anti_woke",
+      "from": "homeschool_ideologue",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "homeschool_ideologue__christian_nationalist",
+      "from": "homeschool_ideologue",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "incel__accelerationist",
+      "from": "incel",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "incel__great_replacement",
+      "from": "incel",
+      "to": "great_replacement",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "looksmaxxer__incel",
+      "from": "looksmaxxer",
+      "to": "incel",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "luxury_lifestyle__anti_woke",
+      "from": "luxury_lifestyle",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "luxury_lifestyle__crypto_bro",
+      "from": "luxury_lifestyle",
+      "to": "crypto_bro",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "luxury_lifestyle__gym_pipeline",
+      "from": "luxury_lifestyle",
+      "to": "gym_pipeline",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "manifestation_entrepreneur__boss_babe",
+      "from": "manifestation_entrepreneur",
+      "to": "boss_babe",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "manifestation_entrepreneur__prosperity_gospel",
+      "from": "manifestation_entrepreneur",
+      "to": "prosperity_gospel",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "manifestation_entrepreneur__wellness_conspiracy",
+      "from": "manifestation_entrepreneur",
+      "to": "wellness_conspiracy",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "meme_warrior__campus_conservative",
+      "from": "meme_warrior",
+      "to": "campus_conservative",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "meme_warrior__groyper",
+      "from": "meme_warrior",
+      "to": "groyper",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "meme_warrior__qanon",
+      "from": "meme_warrior",
+      "to": "qanon",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "mgtow__anti_woke",
+      "from": "mgtow",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "mgtow__black_pill",
+      "from": "mgtow",
+      "to": "black_pill",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "Withdrawal and isolation curdle into deterministic despair."
+    },
+    {
+      "id": "mgtow__incel",
+      "from": "mgtow",
+      "to": "incel",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "mgtow__reconnection",
+      "from": "mgtow",
+      "to": "reconnection",
+      "type": "exit",
+      "strength": "low",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [
+        "ref: personal observation"
+      ],
+      "mechanism": "One sustained friendship re-opens connection."
+    },
+    {
+      "id": "mra__anti_woke",
+      "from": "mra",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "mra__mgtow",
+      "from": "mra",
+      "to": "mgtow",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "mra__red_piller",
+      "from": "mra",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "nofap_ascetic__biohacker",
+      "from": "nofap_ascetic",
+      "to": "biohacker",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "nofap_ascetic__red_piller",
+      "from": "nofap_ascetic",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "nofap_ascetic__sigma_male",
+      "from": "nofap_ascetic",
+      "to": "sigma_male",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "nofap_ascetic__stoicism_larper",
+      "from": "nofap_ascetic",
+      "to": "stoicism_larper",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "patriot_militia__accelerationist",
+      "from": "patriot_militia",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "patriot_militia__sovereign_citizen",
+      "from": "patriot_militia",
+      "to": "sovereign_citizen",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "prepper__accelerationist",
+      "from": "prepper",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "prepper__eco_fascist",
+      "from": "prepper",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "prepper__patriot_militia",
+      "from": "prepper",
+      "to": "patriot_militia",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "prosperity_gospel__christian_nationalist",
+      "from": "prosperity_gospel",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "prosperity_gospel__qanon",
+      "from": "prosperity_gospel",
+      "to": "qanon",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "pua__incel",
+      "from": "pua",
+      "to": "incel",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "pua__mra",
+      "from": "pua",
+      "to": "mra",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "pua__red_piller",
+      "from": "pua",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "qanon__antivax_parent",
+      "from": "qanon",
+      "to": "antivax_parent",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": true
+    },
+    {
+      "id": "qanon__christian_nationalist",
+      "from": "qanon",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "qanon__sovereign_citizen",
+      "from": "qanon",
+      "to": "sovereign_citizen",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "red_piller__anti_woke",
+      "from": "red_piller",
+      "to": "anti_woke",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "red_piller__black_pill",
+      "from": "red_piller",
+      "to": "black_pill",
+      "type": "progression",
+      "strength": "low",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "Repeated rejection hardens strategy into genetic determinism."
+    },
+    {
+      "id": "red_piller__incel",
+      "from": "red_piller",
+      "to": "incel",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "red_piller__mgtow",
+      "from": "red_piller",
+      "to": "mgtow",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "red_piller__reconnection",
+      "from": "red_piller",
+      "to": "reconnection",
+      "type": "exit",
+      "strength": "low",
+      "confidence": "observed",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [
+        "ref: clinical accounts"
+      ],
+      "mechanism": "A trusting relationship falsifies the framework."
+    },
+    {
+      "id": "schizoposer__accelerationist",
+      "from": "schizoposer",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "schizoposer__anon",
+      "from": "schizoposer",
+      "to": "anon",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "schizoposer__eco_fascist",
+      "from": "schizoposer",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "self_improver__grindset_disciple",
+      "from": "self_improver",
+      "to": "grindset_disciple",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "Discipline framing transfers from body to money via overlapping influencers."
+    },
+    {
+      "id": "self_improver__red_piller",
+      "from": "self_improver",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "Self-improvement feeds recommend grievance content explaining dating frustration."
+    },
+    {
+      "id": "sigma_male__grindset_disciple",
+      "from": "sigma_male",
+      "to": "grindset_disciple",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "sigma_male__red_piller",
+      "from": "sigma_male",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": true
+    },
+    {
+      "id": "sigma_male__stoicism_larper",
+      "from": "sigma_male",
+      "to": "stoicism_larper",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "sovereign_citizen__accelerationist",
+      "from": "sovereign_citizen",
+      "to": "accelerationist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "sovereign_citizen__patriot_militia",
+      "from": "sovereign_citizen",
+      "to": "patriot_militia",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "stoicism_larper__grindset_disciple",
+      "from": "stoicism_larper",
+      "to": "grindset_disciple",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "stoicism_larper__red_piller",
+      "from": "stoicism_larper",
+      "to": "red_piller",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "stoicism_larper__sigma_male",
+      "from": "stoicism_larper",
+      "to": "sigma_male",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "tradlife__christian_nationalist",
+      "from": "tradlife",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "tradlife__homeschool_ideologue",
+      "from": "tradlife",
+      "to": "homeschool_ideologue",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "tradlife__identitarian",
+      "from": "tradlife",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "tradwife_creator__christian_nationalist",
+      "from": "tradwife_creator",
+      "to": "christian_nationalist",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "tradwife_creator__identitarian",
+      "from": "tradwife_creator",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "tradwife_creator__tradlife",
+      "from": "tradwife_creator",
+      "to": "tradlife",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "viking_revivalist__eco_fascist",
+      "from": "viking_revivalist",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "viking_revivalist__identitarian",
+      "from": "viking_revivalist",
+      "to": "identitarian",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "wellness_conspiracy__eco_fascist",
+      "from": "wellness_conspiracy",
+      "to": "eco_fascist",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "wellness_conspiracy__qanon",
+      "from": "wellness_conspiracy",
+      "to": "qanon",
+      "type": "progression",
+      "strength": "high",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    },
+    {
+      "id": "wellness_conspiracy__sovereign_citizen",
+      "from": "wellness_conspiracy",
+      "to": "sovereign_citizen",
+      "type": "progression",
+      "strength": "medium",
+      "confidence": "intuited",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "sources": [],
+      "mechanism": "",
+      "bidirectional": false
+    }
+  ],
+  "events": [
+    {
+      "id": "template_scapegoat_convergence",
+      "name": "The Template Convergence (synthetic archetype)",
+      "type": "scapegoat_convergence",
+      "status": "draft",
+      "valid_from": "2026-06",
+      "last_confirmed": "2026-06",
+      "tags": [
+        "scapegoat",
+        "mimetic",
+        "convergence",
+        "moral_panic",
+        "political",
+        "conspiracy"
+      ],
+      "mechanisms": [
+        "mimetic_convergence",
+        "dehumanization",
+        "manufactured_urgency",
+        "conspiracy_thinking",
+        "us_vs_them_framing"
+      ],
+      "trigger": {
+        "date": "2026-06-15",
+        "source": "a mid-tier outlet publishes a single, unverified claim",
+        "claim": "A named individual is secretly orchestrating a coordinated harm against children   (the archetypal 'groomer' position).",
+        "catalyst": "mixed"
+      },
+      "priming": "The target position was pre-loaded with symbolic charge long before the trigger. Each   participating cluster already carried a grievance that could be voiced through this   target: the wellness cluster's distrust of institutions, the tradwife cluster's fear for   the family, the crypto cluster's anti-state resentment, the manosphere's grievance against   a feminized order, and the identitarian cluster's fear of replacement. The algorithm had   been surfacing 'the invasive other' to each of these audiences in its own register for   months, so the target was a pre-installed slot waiting for a face.",
+      "dynamics": {
+        "ignition": "The claim goes viral within hours. Because it is unverified, it is cheap to share and   impossible to disprove quickly — the perfect mimetic object. Each cluster amplifies it   in its own idiom: the wellness cluster frames it as proof that 'they' hide the truth;   the tradwife cluster as a threat to the home; the crypto cluster as state capture; the   manosphere as the feminized elite protecting its own; the identitarian cluster as the   replacement agenda made flesh.",
+        "convergence": "Within 48 hours the five clusters, which share no direct pipeline edges and normally   regard one another with suspicion, are co-amplifying the same hashtag and the same   template. Rivalry between them is suspended: the shared enemy momentarily dissolves   their mutual antagonism. This is the Girardian 'all against one' that re-coheres 'all   against all'.",
+        "escalation": "hours",
+        "peak_lifespan": "3-7 days",
+        "resolution": "The claim is retracted or quietly dropped, but the target's life is already damaged.   The mob disperses — not because it was wrong, but because the tension has been   discharged. The template (a named individual + a harm-to-children claim + a hashtag)   is archived and recycled for the next convergence."
+      },
+      "participants": {
+        "nodes": [
+          "wellness_conspiracy",
+          "tradwife_creator",
+          "crypto_bro",
+          "red_piller",
+          "identitarian"
+        ],
+        "clusters": [
+          "conspiracy_collapse",
+          "lifestyle_aesthetic",
+          "hustle_wealth",
+          "manosphere",
+          "political_machines"
+        ]
+      },
+      "target": {
+        "entity": "a private individual (fictional)",
+        "kind": "person",
+        "symbolic_role": "the invasive other / the groomer / the hidden orchestrator"
+      },
+      "harm": {
+        "to_target": 5,
+        "to_audience": 3,
+        "reversibility": 2
+      },
+      "intervention": {
+        "detection_signals": [
+          "sudden cross-cluster keyword alignment on a single named target",
+          "a single unverified claim amplified out of proportion to its source",
+          "manufactured urgency ('act now', 'they're getting away with it')",
+          "rival communities that normally attack each other co-posting the same template",
+          "the target's name or image circulating with no corroborating evidence"
+        ],
+        "countermeasures": "Name the mechanism out loud: this is a convergence, not a fact. Slow the urgency —   unverified claims are cheap to share and expensive to retract. Route the underlying   grievance toward a cause, never a target: the real problem is institutional, not a   single person. Platform-side, break the cross-cluster template by refusing to   recommend the same hashtag to rival audiences. For the audience, the reversal is   recognizing that the shared enemy is doing the work of community-building — and asking   what real community would look like without it."
+      },
+      "sources": [
+        "ref: \"Girard, 'The Scapegoat' (1986) — the mechanism of the surrogate victim"
+      ]
+    }
+  ]
+}

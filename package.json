@@ -1,0 +1,13 @@
+{
+  "name": "zuck-identity-trap",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "The Identity Trap — compiles DATA/ markdown into graph.json + analysis.json. Zero dependencies.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "serve": "node scripts/serve.mjs"
+  }
+
+}

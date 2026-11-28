@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TRAP — Identity Pipeline Graph</title>
+<meta name="description" content="Interactive directed graph of algorithmically promoted identity pipelines." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark"><a href="https://github.com/escape/trap" alt="Follow the development on GitHub">TRAP</a></span><span class="sub"><a href="https://github.com/escape/trap" alt="Follow the development on GitHub" target="_blank">What is this?</a></span></div>
+    <div class="seg" id="modeSeg">
+      <button data-mode="force">Force</button>
+      <button data-mode="flow">Flow</button>
+    </div>
+    <div class="counts" id="counts"></div>
+    <div class="spacer"></div>
+    <button class="btn" id="fitBtn">Fit</button>
+    <button class="btn primary" id="exportViewBtn">Export view ↓</button>
+  </header>
+
+  <div class="layout">
+    <aside class="rail">
+      <input type="text" id="search" class="search" placeholder="Search identity or alias…" />
+
+      <div class="rail-head">
+        <span class="rail-label">Clusters</span>
+        <button id="resetBtn" class="reset">reset all</button>
+      </div>
+      <div id="clusterList" class="cluster-list"></div>
+
+      <div class="rail-label">Tags</div>
+      <div id="tagList" class="chips"></div>
+
+      <div class="rail-label">Tactics</div>
+      <div id="tacticList" class="checklist"></div>
+
+      <div class="rail-label">Events · convergence</div>
+      <div id="eventList" class="event-list"></div>
+
+      <div class="rail-label">Minimum risk · <span id="riskVal" class="ink">1</span></div>
+
+      <input type="range" id="riskSlider" min="1" max="10" step="1" value="1" />
+      <div class="range-ends"><span>1 low</span><span>10 violence</span></div>
+
+      <div class="rail-label">Node type</div>
+      <div class="type-toggles">
+        <button id="entryToggle" class="type-btn"><span class="dot ring"></span>Entry points only</button>
+        <button id="terminalToggle" class="type-btn"><span class="dot square"></span>Terminal nodes only</button>
+      </div>
+
+      <div class="rail-label">Legend</div>
+      <div class="legend">
+        <div><span class="lg circle"></span>Identity · size = risk</div>
+        <div><span class="lg ringed"></span>Ring = entry point</div>
+        <div><span class="lg sq"></span>Square = terminal</div>
+        <div><span class="lg line"></span>Edge = strength</div>
+        <div><span class="lg dia"></span>Event = convergence point</div>
+      </div>
+
+    </aside>
+
+    <main class="stage">
+      <svg id="graph"></svg>
+      <div class="status" id="status"></div>
+      <div class="zoom">
+        <button id="zoomInBtn">+</button>
+        <button id="zoomOutBtn">−</button>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <p>No identities match all active filters.<br />Filters combine (AND) across sections.</p>
+        <button id="clearEmptyBtn" class="btn primary">Clear all filters</button>
+      </div>
+      <div class="loading" id="loading">loading graph…</div>
+    </main>
+
+    <aside class="panel" id="panel" aria-hidden="true">
+      <div id="panelInner"></div>
+    </aside>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+{
+  "counts": {
+    "clusters": 8,
+    "tags": 15,
+    "tactics": 15,
+    "nodes": 56,
+    "edges": 133,
+    "events": 1
+  },
+  "convergence": {
+    "mimetic_bridges": [
+      {
+        "from": "wellness_conspiracy",
+        "to": "tradwife_creator",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "wellness_conspiracy",
+        "to": "crypto_bro",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "wellness_conspiracy",
+        "to": "red_piller",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "wellness_conspiracy",
+        "to": "identitarian",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "tradwife_creator",
+        "to": "crypto_bro",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "tradwife_creator",
+        "to": "red_piller",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "tradwife_creator",
+        "to": "identitarian",
+        "cross_cluster": true,
+        "has_direct_edge": true,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "crypto_bro",
+        "to": "red_piller",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "crypto_bro",
+        "to": "identitarian",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      },
+      {
+        "from": "red_piller",
+        "to": "identitarian",
+        "cross_cluster": true,
+        "has_direct_edge": false,
+        "via_events": [
+          "template_scapegoat_convergence"
+        ]
+      }
+    ],
+    "convergence_scores": [
+      {
+        "event": "template_scapegoat_convergence",
+        "target": "a private individual (fictional)",
+        "distinct_clusters": 5,
+        "participant_count": 5
+      }
+    ],
+    "cluster_affinity_via_scapegoat": [
+      {
+        "cluster_a": "conspiracy_collapse",
+        "cluster_b": "lifestyle_aesthetic",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "conspiracy_collapse",
+        "cluster_b": "hustle_wealth",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "conspiracy_collapse",
+        "cluster_b": "manosphere",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "conspiracy_collapse",
+        "cluster_b": "political_machines",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "hustle_wealth",
+        "cluster_b": "lifestyle_aesthetic",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "lifestyle_aesthetic",
+        "cluster_b": "manosphere",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "lifestyle_aesthetic",
+        "cluster_b": "political_machines",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "hustle_wealth",
+        "cluster_b": "manosphere",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "hustle_wealth",
+        "cluster_b": "political_machines",
+        "co_mobilizations": 1
+      },
+      {
+        "cluster_a": "manosphere",
+        "cluster_b": "political_machines",
+        "co_mobilizations": 1
+      }
+    ]
+  },
+  "warnings": []
+}
