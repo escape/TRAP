@@ -11,6 +11,7 @@ DATA/
   tactics/<id>.md           one file per tactic   ← cited write-ups live in the body
   nodes/<id>.md             one file per identity (and per exit anchor)
   edges/<from>__<to>.md     one file per relation
+  events/<id>.md            one file per convergence event (the horizontal axis)
   meta.yml                  informational header
 build.mjs                   DATA/ → graph.json + analysis.json (validates, then emits)
 ```
@@ -120,6 +121,51 @@ mechanism: >-
   Adversarial dating frame resolves into total withdrawal once strategy fails.
 ---
 ```
+
+**`events/template_scapegoat_convergence.md`** (convergence event — the horizontal axis)
+```yaml
+---
+id: template_scapegoat_convergence
+name: "The Template Convergence (synthetic archetype)"
+type: scapegoat_convergence
+status: draft
+tags: [scapegoat, mimetic, convergence, moral_panic]
+mechanisms: [mimetic_convergence, dehumanization, manufactured_urgency]
+trigger:
+  date: 2026-06-15
+  source: "a mid-tier outlet publishes a single, unverified claim"
+  claim: "A named individual is secretly orchestrating harm against children."
+  catalyst: mixed
+priming: >-
+  The target position was pre-loaded with symbolic charge long before the trigger.
+dynamics:
+  ignition: "The claim goes viral within hours."
+  convergence: "Five clusters co-amplify the same hashtag and template."
+  escalation: hours
+  peak_lifespan: 3-7 days
+  resolution: "The claim is retracted; the template is recycled."
+participants:
+  nodes: [wellness_conspiracy, tradwife_creator, crypto_bro, red_piller, identitarian]
+  clusters: [conspiracy_collapse, lifestyle_aesthetic, hustle_wealth, manosphere, political_machines]
+target:
+  entity: "a private individual (fictional)"
+  kind: person
+  symbolic_role: the invasive other / the groomer
+harm: { to_target: 5, to_audience: 3, reversibility: 2 }
+intervention:
+  detection_signals: [cross-cluster keyword alignment, single unverified claim, manufactured urgency]
+  countermeasures: >-
+    Name the mechanism; slow the urgency; route the grievance toward a cause, never a target.
+sources:
+  - ref: "Girard, 'The Scapegoat' (1986)"
+    kind: study
+---
+```
+
+Events connect nodes across clusters that share **no direct edge**. The build derives
+**mimetic bridges** (cross-cluster pairs that co-mobilize via an event), a **convergence
+score** per target (distinct clusters pointing at it), and a **cluster-affinity-via-scapegoat
+matrix**. See `DOCS/convergence_events.md` for the theory and reversal playbook.
 
 ## Build
 
