@@ -1,4 +1,4 @@
-# TRAP — Identity Pipeline Graph (web viewer)
+# TRAP — Tribal Algorithms & Pipelines (web viewer)
 
 An interactive directed-graph viewer for the [TRAP](https://github.com/escape/TRAP)
 dataset: algorithmically promoted identities (nodes) and the escalation pathways
