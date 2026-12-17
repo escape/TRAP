@@ -1,4 +1,4 @@
-# The Identity Trap
+# TRAP - Tribal Algorithms & Pipelines
 
 Indexing algorithmically promoted identities that promise self-improvement, belonging, and purpose — but deliver chronic grievance, financial exploitation, and a pipeline toward extremism.
 
