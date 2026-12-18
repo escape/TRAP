@@ -130,11 +130,11 @@ name: "The Template Convergence (synthetic archetype)"
 type: scapegoat_convergence
 status: draft
 tags: [scapegoat, mimetic, convergence, moral_panic]
-mechanisms: [mimetic_convergence, dehumanization, manufactured_urgency]
+mechanisms: [mimetic_convergence, manufactured_urgency, conspiracy_thinking, us_vs_them_framing]
 trigger:
   date: 2026-06-15
   source: "a mid-tier outlet publishes a single, unverified claim"
-  claim: "A named individual is secretly orchestrating harm against children."
+  claim: "The utility is installing new meters to monitor households — 'they're metering your home now'."
   catalyst: mixed
 priming: >-
   The target position was pre-loaded with symbolic charge long before the trigger.
@@ -148,10 +148,10 @@ participants:
   nodes: [wellness_conspiracy, tradwife_creator, crypto_bro, red_piller, identitarian]
   clusters: [conspiracy_collapse, lifestyle_aesthetic, hustle_wealth, manosphere, political_machines]
 target:
-  entity: "a private individual (fictional)"
-  kind: person
-  symbolic_role: the invasive other / the groomer
-harm: { to_target: 5, to_audience: 3, reversibility: 2 }
+  entity: "the utility named in the notice (fictional)"
+  kind: institution
+  symbolic_role: the invasive other / the hidden orchestrator
+harm: { to_target: 2, to_audience: 2, reversibility: 4 }
 intervention:
   detection_signals: [cross-cluster keyword alignment, single unverified claim, manufactured urgency]
   countermeasures: >-

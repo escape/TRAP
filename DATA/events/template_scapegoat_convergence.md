@@ -14,16 +14,15 @@ tags:
   - conspiracy
 mechanisms:
   - mimetic_convergence
-  - dehumanization
   - manufactured_urgency
   - conspiracy_thinking
   - us_vs_them_framing
 trigger:
   date: 2026-06-15
-  source: "a mid-tier outlet publishes a single, unverified claim"
+  source: "a screenshot of a routine utility notice, posted without context"
   claim: >-
-    A named individual is secretly orchestrating a coordinated harm against children
-    (the archetypal 'groomer' position).
+    The utility is installing new meters to monitor households and bill them for
+    what they use — "they're metering your home now".
   catalyst: mixed
 priming: >-
   The target position was pre-loaded with symbolic charge long before the trigger. Each
@@ -31,29 +30,29 @@ priming: >-
   target: the wellness cluster's distrust of institutions, the tradwife cluster's fear for
   the family, the crypto cluster's anti-state resentment, the manosphere's grievance against
   a feminized order, and the identitarian cluster's fear of replacement. The algorithm had
-  been surfacing 'the invasive other' to each of these audiences in its own register for
+  been surfacing "the invasive other" to each of these audiences in its own register for
   months, so the target was a pre-installed slot waiting for a face.
 dynamics:
   ignition: >-
-    The claim goes viral within hours. Because it is unverified, it is cheap to share and
-    impossible to disprove quickly — the perfect mimetic object. Each cluster amplifies it
-    in its own idiom: the wellness cluster frames it as proof that 'they' hide the truth;
-    the tradwife cluster as a threat to the home; the crypto cluster as state capture; the
-    manosphere as the feminized elite protecting its own; the identitarian cluster as the
-    replacement agenda made flesh.
+    The screenshot goes viral within hours. Because it is unverified, it is cheap to share
+    and impossible to disprove quickly — the perfect mimetic object. Each cluster amplifies
+    it in its own idiom: the wellness cluster frames it as proof that "they" hide the cost;
+    the tradwife cluster as a household with no say; the crypto cluster as programmable
+    money and state capture; the manosphere as someone else always paying; the identitarian
+    cluster as a count of who lives here.
   convergence: >-
     Within 48 hours the five clusters, which share no direct pipeline edges and normally
     regard one another with suspicion, are co-amplifying the same hashtag and the same
     template. Rivalry between them is suspended: the shared enemy momentarily dissolves
-    their mutual antagonism. This is the Girardian 'all against one' that re-coheres 'all
-    against all'.
+    their mutual antagonism. This is the Girardian "all against one" that re-coheres "all
+    against all".
   escalation: hours
   peak_lifespan: 3-7 days
   resolution: >-
     The claim is retracted or quietly dropped, but the target's life is already damaged.
     The mob disperses — not because it was wrong, but because the tension has been
-    discharged. The template (a named individual + a harm-to-children claim + a hashtag)
-    is archived and recycled for the next convergence.
+    discharged. The template (a target + a vague claim + a hashtag) is archived and
+    recycled for the next convergence.
 participants:
   nodes:
     - wellness_conspiracy
@@ -68,13 +67,13 @@ participants:
     - manosphere
     - political_machines
 target:
-  entity: "a private individual (fictional)"
-  kind: person
-  symbolic_role: the invasive other / the groomer / the hidden orchestrator
+  entity: "the utility named in the notice (fictional)"
+  kind: institution
+  symbolic_role: the invasive other / the hidden orchestrator
 harm:
-  to_target: 5
-  to_audience: 3
-  reversibility: 2
+  to_target: 2
+  to_audience: 2
+  reversibility: 4
 intervention:
   detection_signals:
     - sudden cross-cluster keyword alignment on a single named target
@@ -105,6 +104,13 @@ _This is a fully fictional, anonymized instance of the convergence mechanism. No
 person, outlet, or event is depicted. It exists to make the structure visible and to serve
 as the copy-template for documenting real events later._
 
+## What this file is
+
+A dry-run fixture: one bland, invented piece of content — a screenshot of a routine utility
+notice, posted without context — and the five clusters that read it as five different
+threats. Nothing here is extreme on purpose. The point is the *shape* of the convergence,
+not the size of the outrage.
+
 ## What this event demonstrates
 
 The graph's nodes and edges model the **vertical** axis: how one identity escalates into a
@@ -116,39 +122,17 @@ The five participants span five clusters and share no direct edges:
 
 | Participant | Cluster | Register of the same enemy |
 |---|---|---|
-| wellness_conspiracy | conspiracy_collapse | "they hide the truth" |
-| tradwife_creator | lifestyle_aesthetic | "the family is under attack" |
-| crypto_bro | hustle_wealth | "state capture" |
-| red_piller | manosphere | "the feminized elite protects its own" |
-| identitarian | political_machines | "the replacement agenda made flesh" |
+| wellness_conspiracy | conspiracy_collapse | "they hide the cost" |
+| tradwife_creator | lifestyle_aesthetic | "the household has no say" |
+| crypto_bro | hustle_wealth | "programmable money / state capture" |
+| red_piller | manosphere | "someone else always pays" |
+| identitarian | political_machines | "they're counting who lives here" |
 
-## The Girardian reading
+## How to reuse this as a template
 
-Mimetic rivalry across clusters produces a generalized crisis of "all against all." The
-scapegoat mechanism resolves it into "all against one." The target is arbitrary *as an
-individual* but perfectly determined *as a position* — which is why the event is recyclable.
-
-## The Schmittian reading
-
-Enemy-construction is the act that constitutes the in-group. Here, a dozen otherwise rival
-identities discover they share one enemy, and that shared enemy momentarily dissolves their
-mutual rivalry. The convergence is a **pseudo-Katechon**: it "holds back" the collapse of
-order by discharging accumulated tension onto a sacrifice, postponing any real confrontation
-with the systemic causes. The algorithm plays the katechon's machinery — it stabilizes the
-attention economy by continuously manufacturing the enemy that keeps rival clusters fused.
-
-## The algorithmic third term
-
-Neither Girard nor Schmitt fully predicted the recommendation layer. It scales both
-mechanisms into a continuous, industrial process:
-
-1. **Priming** — the target's symbolic charge is pre-installed by recommendation.
-2. **Trigger** — breaking news selects the sacrificial candidate.
-3. **Convergence** — shared hashtags/templates let distinct identities co-amplify.
-4. **Expulsion** — mob action discharges the tension.
-5. **Recycling** — the event is archived as a meme-template for the next convergence.
-
-## Reversal
-
-The defensive move is to recognize the convergence *as a mechanism* rather than as a fact
-about the target. See `DOCS/convergence_events.md` for the full playbook.
+1. Pick a **bland, shareable object** — a screenshot, a clip, a rebrand, a notice.
+2. Name the **claim** in one line, as the feed would phrase it.
+3. Fill one **register per cluster** — the same enemy, in that cluster's own vocabulary.
+4. Keep the **harm numbers low** unless the real event earns them.
+5. Point the reader at `DOCS/convergence_events.md` for the theory and the reversal
+   playbook — it does not need to be repeated in the event file.

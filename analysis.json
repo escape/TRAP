@@ -103,7 +103,7 @@
     "convergence_scores": [
       {
         "event": "template_scapegoat_convergence",
-        "target": "a private individual (fictional)",
+        "target": "the utility named in the notice (fictional)",
         "distinct_clusters": 5,
         "participant_count": 5
       }

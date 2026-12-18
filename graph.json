@@ -4831,24 +4831,23 @@
       ],
       "mechanisms": [
         "mimetic_convergence",
-        "dehumanization",
         "manufactured_urgency",
         "conspiracy_thinking",
         "us_vs_them_framing"
       ],
       "trigger": {
         "date": "2026-06-15",
-        "source": "a mid-tier outlet publishes a single, unverified claim",
-        "claim": "A named individual is secretly orchestrating a coordinated harm against children   (the archetypal 'groomer' position).",
+        "source": "a screenshot of a routine utility notice, posted without context",
+        "claim": "The utility is installing new meters to monitor households and bill them for   what they use — \"they're metering your home now\".",
         "catalyst": "mixed"
       },
-      "priming": "The target position was pre-loaded with symbolic charge long before the trigger. Each   participating cluster already carried a grievance that could be voiced through this   target: the wellness cluster's distrust of institutions, the tradwife cluster's fear for   the family, the crypto cluster's anti-state resentment, the manosphere's grievance against   a feminized order, and the identitarian cluster's fear of replacement. The algorithm had   been surfacing 'the invasive other' to each of these audiences in its own register for   months, so the target was a pre-installed slot waiting for a face.",
+      "priming": "The target position was pre-loaded with symbolic charge long before the trigger. Each   participating cluster already carried a grievance that could be voiced through this   target: the wellness cluster's distrust of institutions, the tradwife cluster's fear for   the family, the crypto cluster's anti-state resentment, the manosphere's grievance against   a feminized order, and the identitarian cluster's fear of replacement. The algorithm had   been surfacing \"the invasive other\" to each of these audiences in its own register for   months, so the target was a pre-installed slot waiting for a face.",
       "dynamics": {
-        "ignition": "The claim goes viral within hours. Because it is unverified, it is cheap to share and   impossible to disprove quickly — the perfect mimetic object. Each cluster amplifies it   in its own idiom: the wellness cluster frames it as proof that 'they' hide the truth;   the tradwife cluster as a threat to the home; the crypto cluster as state capture; the   manosphere as the feminized elite protecting its own; the identitarian cluster as the   replacement agenda made flesh.",
-        "convergence": "Within 48 hours the five clusters, which share no direct pipeline edges and normally   regard one another with suspicion, are co-amplifying the same hashtag and the same   template. Rivalry between them is suspended: the shared enemy momentarily dissolves   their mutual antagonism. This is the Girardian 'all against one' that re-coheres 'all   against all'.",
+        "ignition": "The screenshot goes viral within hours. Because it is unverified, it is cheap to share   and impossible to disprove quickly — the perfect mimetic object. Each cluster amplifies   it in its own idiom: the wellness cluster frames it as proof that \"they\" hide the cost;   the tradwife cluster as a household with no say; the crypto cluster as programmable   money and state capture; the manosphere as someone else always paying; the identitarian   cluster as a count of who lives here.",
+        "convergence": "Within 48 hours the five clusters, which share no direct pipeline edges and normally   regard one another with suspicion, are co-amplifying the same hashtag and the same   template. Rivalry between them is suspended: the shared enemy momentarily dissolves   their mutual antagonism. This is the Girardian \"all against one\" that re-coheres \"all   against all\".",
         "escalation": "hours",
         "peak_lifespan": "3-7 days",
-        "resolution": "The claim is retracted or quietly dropped, but the target's life is already damaged.   The mob disperses — not because it was wrong, but because the tension has been   discharged. The template (a named individual + a harm-to-children claim + a hashtag)   is archived and recycled for the next convergence."
+        "resolution": "The claim is retracted or quietly dropped, but the target's life is already damaged.   The mob disperses — not because it was wrong, but because the tension has been   discharged. The template (a target + a vague claim + a hashtag) is archived and   recycled for the next convergence."
       },
       "participants": {
         "nodes": [
@@ -4867,14 +4866,14 @@
         ]
       },
       "target": {
-        "entity": "a private individual (fictional)",
-        "kind": "person",
-        "symbolic_role": "the invasive other / the groomer / the hidden orchestrator"
+        "entity": "the utility named in the notice (fictional)",
+        "kind": "institution",
+        "symbolic_role": "the invasive other / the hidden orchestrator"
       },
       "harm": {
-        "to_target": 5,
-        "to_audience": 3,
-        "reversibility": 2
+        "to_target": 2,
+        "to_audience": 2,
+        "reversibility": 4
       },
       "intervention": {
         "detection_signals": [

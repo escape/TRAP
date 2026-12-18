@@ -56,7 +56,7 @@ double-bind that makes the mechanism self-reinforcing.
 
 ### 2.2 Schmitt: friend/enemy and the Katechon
 Enemy-construction is the act that constitutes the in-group. A convergence event is where
-dozen otherwise rival identities discover they share one enemy — and that shared enemy
+otherwise rival identities discover they share one enemy — and that shared enemy
 momentarily dissolves their mutual rivalry. The convergence is a **pseudo-Katechon**: it
 "holds back" the collapse of order by discharging accumulated tension onto a sacrifice,
 postponing any real confrontation with the systemic causes. The algorithm plays the
